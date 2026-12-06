@@ -1,0 +1,25 @@
+# SUBCULT wallpapers 4K
+
+Twenty-five SUBCULT desktop wallpapers at 3840×2400 (16:10), numbered in rotation order. `01-acid-negative-space.png` is the default.
+
+## How they were made
+
+1. **Generation (2026-11-05).** Each image was generated with Codex's built-in image tool on `sputnik`, in the `subcult-wallpapers-2026-11-05` project, rounds 3 to 7. Each brief came with one reference image that set the style, materials and recurring characters, not the composition. The originals are 1586×992.
+   - [PROMPTS.md](PROMPTS.md) has every brief, word for word.
+   - [prompts/prompts.json](prompts/prompts.json) has the same briefs with titles, styles, rounds, source ids, the reference image for each, and the SHA-256 of each 1586×992 original.
+   - Each original's hash matches the matching file in sputnik's `subcult-minimal` Omarchy theme, which held 109 images (checked 2026-12-06).
+2. **Upscaling (2026-11-07).** 25 of the 109 were picked across the styles and upscaled on `sputnik`:
+   - Real-ESRGAN `realesrgan-x4plus` (ncnn-vulkan) at 4×;
+   - then an ImageMagick Lanczos resize to exactly 3840×2400;
+   - saved as 8-bit PNG with metadata stripped.
+   The selection is recorded in subarchy's ADR 0038, Wallpaper.
+3. **Edits.** `17-ova-window-shift.png` was corrected on 2026-12-06: the figure had two right arms, and the one draped over the bench was removed (#1).
+   - Gemini's image tool edited a full-resolution crop.
+   - The edit was blended back over the arm area only; every other pixel is the original upscale.
+   - The edit prompt is under `edits` in `prompts/prompts.json`.
+
+The reference images and the earlier rounds are not in this repository. They stay in the generation project on `sputnik`, and `prompts/prompts.json` identifies each reference by its path and SHA-256.
+
+## License
+
+GPL-3.0; see [LICENSE](LICENSE).

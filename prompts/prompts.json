@@ -1,0 +1,614 @@
+{
+  "source": "subcult-wallpapers-2026-11-05 generation project on sputnik (~/Work/Lab), rounds 3-7",
+  "note": "prompt is the exact brief sent to the image tool together with the reference image. original is the 1586x992 generated image before upscaling.",
+  "wallpapers": [
+    {
+      "file": "01-acid-negative-space.png",
+      "title": "Acid · Negative Space Transmission",
+      "style": "Minimal acid / club print",
+      "projects": [
+        "SUBCULT"
+      ],
+      "round": "round-4",
+      "sourceId": "01-acid-negative-space",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/01-acid-club-mark.png",
+        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42"
+      },
+      "original": {
+        "file": "concepts/01-acid-negative-space.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "daa33fb06b65990a456b75c87e5d9d8a1a615f1491d202f60d6d8f0046eb4ae2"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL \"subcult.tv\" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.\nMake a spare underground club-print wallpaper on almost-black plum paper. Replace the reference's tilted square with a single broad acid-green elliptical RING seen face-on with a slight diagonal shear, positioned right of center, about 40% of the picture width. The actual black negative spaces and interruptions in this ring resolve into an ingenious oversized interlocking S and C; this is the logo and the main artwork in one physical silkscreen shape, not normal typed letters sitting on top of a ring. Strong optical distortion, intentional asymmetry, slightly rough ink edges, tiny registration slips and very subtle paper tooth. Two narrow lilac ink fragments add motion, but keep most of the picture quiet. Tiny condensed black \"subcult.tv\" follows the lower inner curve of the green print, fully inset and readable. Flat graphic design, absolutely no 3D chrome, planets, cartoon character, glow gradient or extra decorative stamps. The approved dark-plum/acid-green tension and restraint matter more than visual density.",
+      "scene": "Make a spare underground club-print wallpaper on almost-black plum paper. Replace the reference's tilted square with a single broad acid-green elliptical RING seen face-on with a slight diagonal shear, positioned right of center, about 40% of the picture width. The actual black negative spaces and interruptions in this ring resolve into an ingenious oversized interlocking S and C; this is the logo and the main artwork in one physical silkscreen shape, not normal typed letters sitting on top of a ring. Strong optical distortion, intentional asymmetry, slightly rough ink edges, tiny registration slips and very subtle paper tooth. Two narrow lilac ink fragments add motion, but keep most of the picture quiet. Tiny condensed black \"subcult.tv\" follows the lower inner curve of the green print, fully inset and readable. Flat graphic design, absolutely no 3D chrome, planets, cartoon character, glow gradient or extra decorative stamps. The approved dark-plum/acid-green tension and restraint matter more than visual density.",
+      "logo": "Heavy warped SC knocked out of an acid-green orbital print"
+    },
+    {
+      "file": "02-acid-hinge-cut.png",
+      "title": "Acid · Hinge Cut",
+      "style": "Minimal acid / club print",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "30-acid-hinge-cut",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/01-acid-club-mark.png",
+        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42"
+      },
+      "original": {
+        "file": "concepts/30-acid-hinge-cut.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "45814d8cb4fb2d60e512cc87d7be6d5fda9cafa999e9d73a29c19c601fb96d12"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Minimal underground acid club-print design: luminous acid green, black-plum negative space, dusty lilac slivers, flat silkscreen geometry, imperfect ink edges and restrained paper tooth. The SC monogram IS the main graphic, ingenious heavy interlocking readable letterforms, not generic typed initials or a software badge. No gradients, chrome, planets or decorative captions.\nNEW SCENE: Two angular acid-green trapezoid print planes meet at a narrow diagonal dark gap near the left-middle. Their black cutout spaces form one bold interlocking readable SC across the gap. Subtle paper fibers and ink spread, one lilac registration nick. Tiny URL aligned to a lower inside edge. Keep all lettering visible and a vast quiet right-hand dark field.",
+      "scene": "Two angular acid-green trapezoid print planes meet at a narrow diagonal dark gap near the left-middle. Their black cutout spaces form one bold interlocking readable SC across the gap. Subtle paper fibers and ink spread, one lilac registration nick. Tiny URL aligned to a lower inside edge. Keep all lettering visible and a vast quiet right-hand dark field.",
+      "styleAnchor": "Minimal underground acid club-print design: luminous acid green, black-plum negative space, dusty lilac slivers, flat silkscreen geometry, imperfect ink edges and restrained paper tooth. The SC monogram IS the main graphic, ingenious heavy interlocking readable letterforms, not generic typed initials or a software badge. No gradients, chrome, planets or decorative captions."
+    },
+    {
+      "file": "03-ghost-tape-tidal-current.png",
+      "title": "Ghost Tape · Tidal Current",
+      "style": "VHS / translucent tape abstraction",
+      "projects": [
+        "Undertow",
+        "SUBCULT"
+      ],
+      "round": "round-4",
+      "sourceId": "02-ghost-tape-tidal-current",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/02-ghost-tape-imprint.png",
+        "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38"
+      },
+      "original": {
+        "file": "concepts/02-ghost-tape-tidal-current.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "3a01c03b70419229f9db24be94438f511a6ae4be45bda775af170149cffd8122"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL \"subcult.tv\" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.\nUse the same translucent lavender tape, ghosted scanlines, coarse halftone and purple-black depth, but create a NEW abstraction: a long magnetic ribbon flows from the lower middle into a single vast suspended curling wave at right, like a tide frozen just before breaking. No two circular reels and no mechanical spool. Warm silver magnetic particles trace multiple receding ghost exposures of its edge; one tiny phosphor-green splice catches the light. Leave the upper-left half mostly deep dark space. A short quieter ribbon near the wave's base elegantly curls into the readable letters SC, physically made from the same translucent material, not a separate solid icon. Very small faded lilac \"UNDERTOW\" and \"subcult.tv\" can be part of an imperfect rubbed record-label imprint near the ribbon, with no opaque sticker or title card. Understated analog spectral art, not glossy 3D, smoke or ocean photography.",
+      "scene": "Use the same translucent lavender tape, ghosted scanlines, coarse halftone and purple-black depth, but create a NEW abstraction: a long magnetic ribbon flows from the lower middle into a single vast suspended curling wave at right, like a tide frozen just before breaking. No two circular reels and no mechanical spool. Warm silver magnetic particles trace multiple receding ghost exposures of its edge; one tiny phosphor-green splice catches the light. Leave the upper-left half mostly deep dark space. A short quieter ribbon near the wave's base elegantly curls into the readable letters SC, physically made from the same translucent material, not a separate solid icon. Very small faded lilac \"UNDERTOW\" and \"subcult.tv\" can be part of an imperfect rubbed record-label imprint near the ribbon, with no opaque sticker or title card. Understated analog spectral art, not glossy 3D, smoke or ocean photography.",
+      "logo": "Faint SC formed by transparent magnetic ribbon in the tide"
+    },
+    {
+      "file": "04-riso-spool-rainy-listening.png",
+      "title": "Spool · Rainy Listening Bench",
+      "style": "Risograph / record-label print",
+      "projects": [
+        "Undertow",
+        "SUBCULT"
+      ],
+      "round": "round-6",
+      "sourceId": "03-riso-spool-rainy-listening",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/03-spool-riso-seal.png",
+        "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620"
+      },
+      "original": {
+        "file": "concepts/03-riso-spool-rainy-listening.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "228e0ac76636bd2e28313ca04a48d503650c92fe08f3dceec0ceddaa6a4cf94b"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished full-bleed landscape 16:10 desktop wallpaper concept. Image 1 is the STYLE, MATERIAL and recurring-character REFERENCE only, not an edit target or a layout to duplicate. Create a genuinely new composition within that art family. Keep named characters recognizable and adult humans adult. Give the desktop one clear focal area and generous calm space; complete subjects and important branding must be inset at least 7% from every edge. Let background scenery continue naturally to the edges. Branding must belong to the artwork: an original readable SC or SUBCULT mark made with the same ink, stitch, paint, engraving, print grain or phosphor as the scene, shaded in its perspective and light. Adapt brand colors to the art. No pasted-on polished purple SC circle, corporate URL lockup, watermark, software frame, outer poster border or sheet of alternatives. Small \"subcult.tv\" and a few project names are welcome as physical details. No numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\", no decorative status captions or giant text blocks. Deliver one wallpaper only.\nTranslate exactly one Spool into the same hand-pulled risograph: square purple cassette body, very large cream eyes, two small tape reels low on his face, acid-green gloves and green sneaker feet. Preserve coarse dots, dry edges, limited violet/green/cream inks and imperfect registration. New scene: Spool sits on a little battered wooden park bench under a broad patched umbrella, listening contentedly to a tiny portable radio while rain falls beyond the umbrella. The whole small vignette sits in the lower-left, with the complete umbrella canopy, feet and bench well inset; the right half is quiet textured midnight-plum. The radio bears the small word \"UNDERTOW\". A clever chunky hand-carved SC stencil is printed directly on the bench's front wooden plank with dusty lilac ink and a sliver of misregistered green; tiny rubbed \"subcult.tv\" follows the same plank. The mark must be as inky and imperfect as the illustration. Gentle humor, no sad rain cliché, no giant logo, no detached corner stamp and no planner or paper heading.",
+      "scene": "Translate exactly one Spool into the same hand-pulled risograph: square purple cassette body, very large cream eyes, two small tape reels low on his face, acid-green gloves and green sneaker feet. Preserve coarse dots, dry edges, limited violet/green/cream inks and imperfect registration. New scene: Spool sits on a little battered wooden park bench under a broad patched umbrella, listening contentedly to a tiny portable radio while rain falls beyond the umbrella. The whole small vignette sits in the lower-left, with the complete umbrella canopy, feet and bench well inset; the right half is quiet textured midnight-plum. The radio bears the small word \"UNDERTOW\". A clever chunky hand-carved SC stencil is printed directly on the bench's front wooden plank with dusty lilac ink and a sliver of misregistered green; tiny rubbed \"subcult.tv\" follows the same plank. The mark must be as inky and imperfect as the illustration. Gentle humor, no sad rain cliché, no giant logo, no detached corner stamp and no planner or paper heading.",
+      "logo": "Dry two-ink SC stencil on a park bench"
+    },
+    {
+      "file": "05-midnight-tide-archive.png",
+      "title": "Midnight Preservation · Tide Archive",
+      "style": "Painted archive / cel Spool",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "36-midnight-tide-archive",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/04-midnight-bench-stencil.png",
+        "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d"
+      },
+      "original": {
+        "file": "concepts/36-midnight-tide-archive.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "50f4e5609b5c69b56f7588a219c78c8ef78cddd00a6d07163e284ecdcd7a6995"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Cinematic midnight media-preservation world: blue-violet painted architecture, shadowy shelves and worn old machines, crisp cel Spool, green/amber practical lights and fine film grain. Spool retains his small purple square cassette body, big cream eyes, two low reels, green hands/shoes. SC is weathered paint or a maker plate in the environment, never a corner badge.\nNEW SCENE: Spool stands beneath the lamp of an old coastal archive signal room, carefully winding magnetic tape at a bench while moonlit tidal water reflects through a huge industrial window. ARKHIV crate under the bench, weathered SC stencil and tiny URL on its front. Wet stone, deep blue-black space, green task light, no crowded neon skyline.",
+      "scene": "Spool stands beneath the lamp of an old coastal archive signal room, carefully winding magnetic tape at a bench while moonlit tidal water reflects through a huge industrial window. ARKHIV crate under the bench, weathered SC stencil and tiny URL on its front. Wet stone, deep blue-black space, green task light, no crowded neon skyline.",
+      "styleAnchor": "Cinematic midnight media-preservation world: blue-violet painted architecture, shadowy shelves and worn old machines, crisp cel Spool, green/amber practical lights and fine film grain. Spool retains his small purple square cassette body, big cream eyes, two low reels, green hands/shoes. SC is weathered paint or a maker plate in the environment, never a corner badge."
+    },
+    {
+      "file": "06-midnight-bench-stencil.png",
+      "title": "Midnight Preservation · Workshop Stencil",
+      "style": "Painted archive / cel Spool",
+      "projects": [
+        "SUBCULT"
+      ],
+      "round": "round-3",
+      "sourceId": "04-midnight-bench-stencil",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "concepts/04-midnight-preservation.png",
+        "sha256": "6f58b849c2ce1d87a7c5d7c5e8de2f225f96504a074b45913390d2198d879f9e"
+      },
+      "original": {
+        "file": "concepts/04-midnight-bench-stencil.png",
+        "width": 1585,
+        "height": 992,
+        "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d"
+      },
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the vast midnight archive aisle, window, shelves, tiny purple Spool and warmly lit repair bench. Integrate a compact original SC repair-cooperative stencil physically onto the front of the green metal drawer directly beneath the bench at right. Invent angular connected S and C forms with a couple of functional stencil bridges, cream paint weathered at the edges, rendered in exactly the same painted anime perspective and lamp light as the drawer. Tiny \"subcult.tv\" painted beneath, if legible at this scale. Do not add anything to the empty floor or the corners of the image. The owner should discover the logo as a detail on the workshop furniture. Preserve all character and scene details.",
+      "details": "Keep the vast midnight archive aisle, window, shelves, tiny purple Spool and warmly lit repair bench. Integrate a compact original SC repair-cooperative stencil physically onto the front of the green metal drawer directly beneath the bench at right. Invent angular connected S and C forms with a couple of functional stencil bridges, cream paint weathered at the edges, rendered in exactly the same painted anime perspective and lamp light as the drawer. Tiny \"subcult.tv\" painted beneath, if legible at this scale. Do not add anything to the empty floor or the corners of the image. The owner should discover the logo as a detail on the workshop furniture. Preserve all character and scene details.",
+      "logo": "Weathered repair-cooperative SC stencil"
+    },
+    {
+      "file": "07-lunar-stitched-mark.png",
+      "title": "Lunar Workshop · Sewn by Spool",
+      "style": "Stop-motion / handmade miniature",
+      "projects": [
+        "SUBCULT"
+      ],
+      "round": "round-3",
+      "sourceId": "05-lunar-stitched-mark",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "concepts/05-spool-lunar-workshop.png",
+        "sha256": "807911e01e714f2e88e925fb4b923f9c84650fe9b32573965c1577e0cf00eee8"
+      },
+      "original": {
+        "file": "concepts/05-lunar-stitched-mark.png",
+        "width": 1585,
+        "height": 992,
+        "sha256": "e0e0953f3bcf3f0904b6163b56a4fa7f9c184fe007cff780b10a3d5c41d12153"
+      },
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the practical miniature, tactile clay/resin Spool, moon crescent, repair bench, felt lamp, tiny plants and camera depth. The little felt cloth draped over the FRONT of Spool's workbench already has a stitched edge. Turn that cloth into the SUBCULT brand presence by stitching a clever interlocking SC with acid-green thread into its plum felt face. The letters are visibly made from individual chunky yarn stitches and form one bespoke playful monogram, slightly uneven and hand-sewn, lit by the same lamp and bent with the cloth. Add very small stitched \"subcult.tv\" along the bottom only if it fits. No flat decals, no corner logos, no extra signs or objects. Keep the character, hands, tools, feet, bench and background unchanged.",
+      "details": "Preserve the practical miniature, tactile clay/resin Spool, moon crescent, repair bench, felt lamp, tiny plants and camera depth. The little felt cloth draped over the FRONT of Spool's workbench already has a stitched edge. Turn that cloth into the SUBCULT brand presence by stitching a clever interlocking SC with acid-green thread into its plum felt face. The letters are visibly made from individual chunky yarn stitches and form one bespoke playful monogram, slightly uneven and hand-sewn, lit by the same lamp and bent with the cloth. Add very small stitched \"subcult.tv\" along the bottom only if it fits. No flat decals, no corner logos, no extra signs or objects. Keep the character, hands, tools, feet, bench and background unchanged.",
+      "logo": "Yarn-stitched SC felt emblem"
+    },
+    {
+      "file": "08-moth-botanical-sigil.png",
+      "title": "Natural Moth · Botanical Imprint",
+      "style": "Engraved botanical / scratchboard",
+      "projects": [
+        "SUBCULT"
+      ],
+      "round": "round-3",
+      "sourceId": "06-moth-botanical-sigil",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-2/concepts/07-natural-moth.png",
+        "sha256": "78beddeb3afa9ec38d961c8ae52e7b7225d75ee5a9405da06b4e57c0aa201e91"
+      },
+      "original": {
+        "file": "concepts/06-moth-botanical-sigil.png",
+        "width": 1585,
+        "height": 992,
+        "sha256": "1f17298d436963ef6ed9d6512f62d3982f91becf281050b24fdcd1679bc288fc"
+      },
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the entirely natural moth, organic eyespots and feathered antennae, floating botanical island, sparse glowing plants and small moon. Remove the purple circular logo and its URL from lower-left and restore the dark plum paper there. Replace them in that same quiet region with a much subtler engraved botanical SC monogram. Design graceful readable S and C from curling fern stems and fine root filigree, with the same silvery-lilac scratchboard hatch marks as the moth. Not a circle or seal. A few very muted green tips connect it to the flora. About 7% of frame width, surrounded by dark paper, with tiny hand-engraved italic \"subcult.tv\" below. This should look like the illustrator's own botanical colophon, not a sticker. No mechanical parts anywhere on the moth.",
+      "details": "Keep the entirely natural moth, organic eyespots and feathered antennae, floating botanical island, sparse glowing plants and small moon. Remove the purple circular logo and its URL from lower-left and restore the dark plum paper there. Replace them in that same quiet region with a much subtler engraved botanical SC monogram. Design graceful readable S and C from curling fern stems and fine root filigree, with the same silvery-lilac scratchboard hatch marks as the moth. Not a circle or seal. A few very muted green tips connect it to the flora. About 7% of frame width, surrounded by dark paper, with tiny hand-engraved italic \"subcult.tv\" below. This should look like the illustrator's own botanical colophon, not a sticker. No mechanical parts anywhere on the moth.",
+      "logo": "Engraved root-and-fern SC monogram"
+    },
+    {
+      "file": "09-cel-arkhiv-last-train.png",
+      "title": "Arkhiv · Last Archive Train",
+      "style": "1990s cel anime",
+      "projects": [
+        "Arkhiv",
+        "Lineage",
+        "SUBCULT"
+      ],
+      "round": "round-4",
+      "sourceId": "07-cel-arkhiv-last-train",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/07-arkhiv-cel-insignia.png",
+        "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2"
+      },
+      "original": {
+        "file": "concepts/07-cel-arkhiv-last-train.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL \"subcult.tv\" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.\nAn early-1990s hand-drawn cel anime film still with clean ink contours, hard limited shadows, worn painted environment and subtle film grain. Preserve Chora as the same adult short black-haired woman with olive utility jacket, dark shirt and dark cargo trousers. A genuinely new setting: she sits on the end bench of an almost-empty late-night archive shuttle train, holding an Arkhiv cardboard box of rescued zines on her knees. Rain beads on the long window; dim amber carriage lights reflect against a dark blue harbor passing outside. One little LINEAGE cassette lies beside a portable deck on the seat. Her olive sleeve bears the understated angular SC cream-and-rust crew patch, drawn and shaded as cloth in this same anime medium. Small faded \"subcult.tv\" on the box's lid, and the familiar simple Arkhiv stacked-pages mark on its side; use the reference to retain their character. Chora and box right of center; long receding empty seats create quiet space left. Keep her face reflective and capable, not sad glamour, no modern glossy game rendering and no corner graphic.",
+      "scene": "An early-1990s hand-drawn cel anime film still with clean ink contours, hard limited shadows, worn painted environment and subtle film grain. Preserve Chora as the same adult short black-haired woman with olive utility jacket, dark shirt and dark cargo trousers. A genuinely new setting: she sits on the end bench of an almost-empty late-night archive shuttle train, holding an Arkhiv cardboard box of rescued zines on her knees. Rain beads on the long window; dim amber carriage lights reflect against a dark blue harbor passing outside. One little LINEAGE cassette lies beside a portable deck on the seat. Her olive sleeve bears the understated angular SC cream-and-rust crew patch, drawn and shaded as cloth in this same anime medium. Small faded \"subcult.tv\" on the box's lid, and the familiar simple Arkhiv stacked-pages mark on its side; use the reference to retain their character. Chora and box right of center; long receding empty seats create quiet space left. Keep her face reflective and capable, not sad glamour, no modern glossy game rendering and no corner graphic.",
+      "logo": "Cream-and-rust SC crew patch on Chora’s jacket"
+    },
+    {
+      "file": "10-cel-arkhiv-harbor-crossing.png",
+      "title": "Arkhiv · Harbor Crossing",
+      "style": null,
+      "projects": [
+        "Arkhiv",
+        "Lineage",
+        "SUBCULT"
+      ],
+      "round": "round-5",
+      "sourceId": "03-cel-arkhiv-harbor-crossing",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-4/concepts/07-cel-arkhiv-last-train.png",
+        "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50"
+      },
+      "original": {
+        "file": "concepts/03-cel-arkhiv-harbor-crossing.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "1bc764c9a9e1fbe311d8354a28d8371dad3dedc071b6087749ae29c203e4662c"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small \"subcult.tv\" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.\nKeep the early-1990s hand-inked cel anime, hard economical shadows, industrial painted backgrounds, rain reflections and restrained film grain. Preserve Chora as the same adult woman with short black hair, olive utility jacket, dark shirt and dark cargo trousers; same face and quiet capable demeanor. New setting: she stands under a small awning on the open deck of an overnight harbor ferry, steadying a trolley of dry archival cases with one hand while a little wind lifts her hair. Dark water and dock cranes drift past; a warm amber landing light and a few quiet reflected streaks suggest the far shore. One case carries a modest ARKHIV stacked-pages logo and the readable name \"ARKHIV\"; a narrow cassette container reads \"LINEAGE\". On her coat sleeve the SC crew insignia is cream embroidery with one muted rust diagonal, woven into the fabric, inked and shaded consistently with her jacket. Small faded \"subcult.tv\" belongs on a case flap. No detached corner brand. Chora, trolley and awning occupy the right third; give the left broad dark sea and rainy blue-gray atmosphere. Understated archival work as a voyage, no action pose, no glamorous costume or glossy modern game render.",
+      "scene": "Keep the early-1990s hand-inked cel anime, hard economical shadows, industrial painted backgrounds, rain reflections and restrained film grain. Preserve Chora as the same adult woman with short black hair, olive utility jacket, dark shirt and dark cargo trousers; same face and quiet capable demeanor. New setting: she stands under a small awning on the open deck of an overnight harbor ferry, steadying a trolley of dry archival cases with one hand while a little wind lifts her hair. Dark water and dock cranes drift past; a warm amber landing light and a few quiet reflected streaks suggest the far shore. One case carries a modest ARKHIV stacked-pages logo and the readable name \"ARKHIV\"; a narrow cassette container reads \"LINEAGE\". On her coat sleeve the SC crew insignia is cream embroidery with one muted rust diagonal, woven into the fabric, inked and shaded consistently with her jacket. Small faded \"subcult.tv\" belongs on a case flap. No detached corner brand. Chora, trolley and awning occupy the right third; give the left broad dark sea and rainy blue-gray atmosphere. Understated archival work as a voyage, no action pose, no glamorous costume or glossy modern game render.",
+      "logo": "Cream-and-rust SC embroidered on a ferry crew coat"
+    },
+    {
+      "file": "11-watercolor-after-the-rain.png",
+      "title": "The Common House · After the Rain",
+      "style": "Watercolor slice of life",
+      "projects": [
+        "Patchwork",
+        "Kork",
+        "Commons",
+        "The Common House",
+        "SUBCULT"
+      ],
+      "round": "round-4",
+      "sourceId": "08-watercolor-after-the-rain",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/08-common-room-sewn-signature.png",
+        "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae"
+      },
+      "original": {
+        "file": "concepts/08-watercolor-after-the-rain.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL \"subcult.tv\" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.\nUse the reference's warm hand-painted watercolor slice-of-life anime, fine loose ink, cotton-paper grain, diluted pigments and tangible fabric. New scene at blue hour after a rainy community print night: in the open doorway of THE COMMON HOUSE, two adult women gently hang freshly printed COMMONS zine pages on a string to dry while a third folds cloth beside a little press. Wet courtyard stones reflect a warm lamp; potted herbs and blue hydrangeas frame the doorway. The room and people are concentrated toward the right with spacious soft indigo rain-wash shadows to the left. Clothing stays adult and practical; one apron carries the existing small orange Patchwork P badge. A Kork note board is visible inside. The custom SUBCULT mark is a terracotta-and-sage SC block print on one folded linen hanging over a low bench, with little watercolor bleeds and faint handwritten \"subcult.tv\". It should look printed by the people in the picture, not added after the illustration. Keep the scene quieter and cooler than the original sunny room. No crisp floating marks.",
+      "scene": "Use the reference's warm hand-painted watercolor slice-of-life anime, fine loose ink, cotton-paper grain, diluted pigments and tangible fabric. New scene at blue hour after a rainy community print night: in the open doorway of THE COMMON HOUSE, two adult women gently hang freshly printed COMMONS zine pages on a string to dry while a third folds cloth beside a little press. Wet courtyard stones reflect a warm lamp; potted herbs and blue hydrangeas frame the doorway. The room and people are concentrated toward the right with spacious soft indigo rain-wash shadows to the left. Clothing stays adult and practical; one apron carries the existing small orange Patchwork P badge. A Kork note board is visible inside. The custom SUBCULT mark is a terracotta-and-sage SC block print on one folded linen hanging over a low bench, with little watercolor bleeds and faint handwritten \"subcult.tv\". It should look printed by the people in the picture, not added after the illustration. Keep the scene quieter and cooler than the original sunny room. No crisp floating marks.",
+      "logo": "Soft block-printed SC on folded community linens"
+    },
+    {
+      "file": "12-watercolor-winter-print-night.png",
+      "title": "The Common House · Winter Print Night",
+      "style": null,
+      "projects": [
+        "The Common House",
+        "Commons",
+        "Patchwork",
+        "SUBCULT"
+      ],
+      "round": "round-5",
+      "sourceId": "06-watercolor-winter-print-night",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-4/concepts/08-watercolor-after-the-rain.png",
+        "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2"
+      },
+      "original": {
+        "file": "concepts/06-watercolor-winter-print-night.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "7a9c686632a5a310e97fa54e63036d8dfce828fdd44415055964ce322fec3ffc"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small \"subcult.tv\" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.\nA new intimate winter-night scene in the approved loose watercolor anime style: fine broken ink contours, warm paper grain, pigments pooling naturally, human adult faces. Preserve the same community workshop's adult women and their recognizable hairstyles, glasses, olive work jacket and rust headscarf, now with practical knit layers. They work together at a small hand press and lay new COMMONS zine pages on a wooden drying rack. Outside a very broad dark-blue window, snow falls gently over the herb garden; reflections of amber paper lanterns stay subtle. The room is warm clay-red, honey wood and dusty mauve against blue-black winter. Put the people and press to the right and let the left half be a quieter snowy window and a few silhouetted plant stems. A handmade patchwork quilt hangs over the bench, its muted plum square embroidered with an original cream-and-sage interlocking SC, visible wool stitches and a tiny stitched \"subcult.tv\", bent with the quilt's folds. A small orange Patchwork P is sewn onto a tote beside the rack. No giant wall labels, no crisp corner mark, no decorative category captions. Cozy cooperative work rather than a staged holiday card; no holiday icons.",
+      "scene": "A new intimate winter-night scene in the approved loose watercolor anime style: fine broken ink contours, warm paper grain, pigments pooling naturally, human adult faces. Preserve the same community workshop's adult women and their recognizable hairstyles, glasses, olive work jacket and rust headscarf, now with practical knit layers. They work together at a small hand press and lay new COMMONS zine pages on a wooden drying rack. Outside a very broad dark-blue window, snow falls gently over the herb garden; reflections of amber paper lanterns stay subtle. The room is warm clay-red, honey wood and dusty mauve against blue-black winter. Put the people and press to the right and let the left half be a quieter snowy window and a few silhouetted plant stems. A handmade patchwork quilt hangs over the bench, its muted plum square embroidered with an original cream-and-sage interlocking SC, visible wool stitches and a tiny stitched \"subcult.tv\", bent with the quilt's folds. A small orange Patchwork P is sewn onto a tote beside the rack. No giant wall labels, no crisp corner mark, no decorative category captions. Cozy cooperative work rather than a staged holiday card; no holiday icons.",
+      "logo": "Wool-stitched SC on a handmade quilt"
+    },
+    {
+      "file": "13-noir-phosphor-monogram.png",
+      "title": "Subcult OS · Phosphor Signature",
+      "style": "Neo-noir / CRT cel anime",
+      "projects": [
+        "Subcult OS",
+        "patstack",
+        "tmux popups",
+        "SUBCULT"
+      ],
+      "round": "round-3",
+      "sourceId": "09-noir-phosphor-monogram",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-2/concepts/14-subcult-os-noir.png",
+        "sha256": "480dcc4330db41d640f524479c8938da0ff09c476dc7f88a95a41c9044c3580c"
+      },
+      "original": {
+        "file": "concepts/09-noir-phosphor-monogram.png",
+        "width": 1585,
+        "height": 992,
+        "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d"
+      },
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the adult operator's face, glasses, typing hands, rainy night window, very dark room, CRT hardware, patstack rack sticker and green screen windows. Remove the floating purple SC circle and URL from bottom-left and reconstruct the dark chair/floor texture. Redesign the central existing OS graphic ON THE CRT as a bespoke angular SC phosphor monogram built from a small grid of luminous green terminal segments. The connected SC lettering shares one vertical stroke, subtle scanline breakup and halation, with \"SUBCULT OS\" below and a very small \"subcult.tv\" at the bottom of the screen. The mark must bow with the CRT glass, share its low brightness and reflections, illuminate the scene consistently and look drawn in the same restrained cel anime. Keep the printed patstack sticker and terminal window lines. No detached corner logo or new bright graphics elsewhere.",
+      "details": "Preserve the adult operator's face, glasses, typing hands, rainy night window, very dark room, CRT hardware, patstack rack sticker and green screen windows. Remove the floating purple SC circle and URL from bottom-left and reconstruct the dark chair/floor texture. Redesign the central existing OS graphic ON THE CRT as a bespoke angular SC phosphor monogram built from a small grid of luminous green terminal segments. The connected SC lettering shares one vertical stroke, subtle scanline breakup and halation, with \"SUBCULT OS\" below and a very small \"subcult.tv\" at the bottom of the screen. The mark must bow with the CRT glass, share its low brightness and reflections, illuminate the scene consistently and look drawn in the same restrained cel anime. Keep the printed patstack sticker and terminal window lines. No detached corner logo or new bright graphics elsewhere.",
+      "logo": "Scanline SC terminal glyph"
+    },
+    {
+      "file": "14-noir-platform-terminal.png",
+      "title": "Subcult OS · Platform Terminal",
+      "style": "Neo-noir / CRT cel anime",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "39-noir-platform-terminal",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/09-noir-phosphor-monogram.png",
+        "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d"
+      },
+      "original": {
+        "file": "concepts/39-noir-platform-terminal.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "81eea842c83dbdd219112153bd3458016ff531570359559595abb9141c87df5e"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Very dark hand-inked neo-noir anime, green phosphor and bruise-violet reflections, fine grain and worn infrastructure. Preserve the adult operator: short textured brown hair, dark rectangular glasses, high-collared utility jacket. SC is a dim segmented green glyph on curved CRT glass with SUBCULT OS and tiny URL inside the display. Subdued patstack rack-strip motif on equipment. No floating logo or code paragraphs.\nNEW SCENE: The operator repairs a small rugged terminal beneath a closed station platform's maintenance canopy. Wet concrete, a low signal lamp, a few cable conduits and distant empty rails. His profile and hands catch the CRT glow. SC terminal emblem visible on screen, patstack sticker on a toolbox. Person and gear right, broad darkness left.",
+      "scene": "The operator repairs a small rugged terminal beneath a closed station platform's maintenance canopy. Wet concrete, a low signal lamp, a few cable conduits and distant empty rails. His profile and hands catch the CRT glow. SC terminal emblem visible on screen, patstack sticker on a toolbox. Person and gear right, broad darkness left.",
+      "styleAnchor": "Very dark hand-inked neo-noir anime, green phosphor and bruise-violet reflections, fine grain and worn infrastructure. Preserve the adult operator: short textured brown hair, dark rectangular glasses, high-collared utility jacket. SC is a dim segmented green glyph on curved CRT glass with SUBCULT OS and tiny URL inside the display. Subdued patstack rack-strip motif on equipment. No floating logo or code paragraphs."
+    },
+    {
+      "file": "15-cosmic-orrery-ferry.png",
+      "title": "Clustr Galaxy · The Orrery Ferry",
+      "style": null,
+      "projects": [
+        "Clustr Galaxy",
+        "Prichal",
+        "Left Field",
+        "SUBCULT"
+      ],
+      "round": "round-5",
+      "sourceId": "07-cosmic-orrery-ferry",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-4/concepts/10-cosmic-common-orbit.png",
+        "sha256": "60d6a7148870877f996c63ef5f45d5f2342865aaa647240dc793662a07218a6c"
+      },
+      "original": {
+        "file": "concepts/07-cosmic-orrery-ferry.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "9c4d3e1a6e29a40584e53053148c51bddc6a69533b8c50ad4193d26a7f0aa516"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small \"subcult.tv\" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.\nUse the same vintage 1970s astronomy-book illustration with subtle anime faces: restrained navy/ochre/cream palette, printed stippling, delicate hatching, paper tooth and tangible warm brass. Preserve adult Chora's short black hair, olive utility jacket and capable understated face. New setting: a small old wooden observatory ferry crosses a still dark lake beneath an impossibly immense arch of stars and a ringed planet. The planet and galaxies reflect as broken gold specks in the water, not a glowing modern digital space render. Chora stands at a compact brass navigation wheel; a modest mobile orrery hangs beneath the boat's canvas roof. The stern has a small carved plaque reading \"PRICHAL\"; a folded atlas on a wooden chart table reads \"LEFT FIELD\"; a little maker's plate reads \"CLUSTR GALAXY\". Work the SC logo into the navigation wheel hub as a fine etched brass S and C with a star and one orbital curve, tiny \"subcult.tv\" around the rim; shade it in exactly the same printed illustration. Boat and person well inside the lower-right; large quiet ink-dark lake and sky elsewhere. No separate corner badge, no UI map grids and no huge typographic constellations.",
+      "scene": "Use the same vintage 1970s astronomy-book illustration with subtle anime faces: restrained navy/ochre/cream palette, printed stippling, delicate hatching, paper tooth and tangible warm brass. Preserve adult Chora's short black hair, olive utility jacket and capable understated face. New setting: a small old wooden observatory ferry crosses a still dark lake beneath an impossibly immense arch of stars and a ringed planet. The planet and galaxies reflect as broken gold specks in the water, not a glowing modern digital space render. Chora stands at a compact brass navigation wheel; a modest mobile orrery hangs beneath the boat's canvas roof. The stern has a small carved plaque reading \"PRICHAL\"; a folded atlas on a wooden chart table reads \"LEFT FIELD\"; a little maker's plate reads \"CLUSTR GALAXY\". Work the SC logo into the navigation wheel hub as a fine etched brass S and C with a star and one orbital curve, tiny \"subcult.tv\" around the rim; shade it in exactly the same printed illustration. Boat and person well inside the lower-right; large quiet ink-dark lake and sky elsewhere. No separate corner badge, no UI map grids and no huge typographic constellations.",
+      "logo": "Etched SC orbit crest on a brass navigation wheel"
+    },
+    {
+      "file": "16-cosmic-desert-eclipse-station.png",
+      "title": "Clustr Galaxy · Eclipse Station",
+      "style": "Cosmic illustration / vintage astronomy anime",
+      "projects": [
+        "Clustr Galaxy",
+        "Left Field",
+        "Prichal",
+        "SUBCULT"
+      ],
+      "round": "round-6",
+      "sourceId": "10-cosmic-desert-eclipse-station",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/10-galaxy-astrolabe-crest.png",
+        "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda"
+      },
+      "original": {
+        "file": "concepts/10-cosmic-desert-eclipse-station.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "1a24c25813864a751cf9cad5b61403df6a88d87605b85de4b8b6e12b99b97713"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: ONE finished full-bleed landscape 16:10 desktop wallpaper concept. Image 1 is the STYLE, MATERIAL and recurring-character REFERENCE only, not an edit target or a layout to duplicate. Create a genuinely new composition within that art family. Keep named characters recognizable and adult humans adult. Give the desktop one clear focal area and generous calm space; complete subjects and important branding must be inset at least 7% from every edge. Let background scenery continue naturally to the edges. Branding must belong to the artwork: an original readable SC or SUBCULT mark made with the same ink, stitch, paint, engraving, print grain or phosphor as the scene, shaded in its perspective and light. Adapt brand colors to the art. No pasted-on polished purple SC circle, corporate URL lockup, watermark, software frame, outer poster border or sheet of alternatives. Small \"subcult.tv\" and a few project names are welcome as physical details. No numbered workspace/category labels such as \"03 / ARCHIVE\" or \"05 / PRESS\", no decorative status captions or giant text blocks. Deliver one wallpaper only.\nKeep the reference's vintage 1970s astronomy-book / quiet anime fusion: stippled navy, warm ochre and cream, fine hand-drawn lines, paper wear and believable brass. Preserve adult Chora's short black hair, olive utility jacket and restrained thoughtful face. New setting: a small canvas eclipse-observation camp on a remote dark desert plateau. She stands beside a low field table adjusting a brass sextant toward a huge total eclipse, its thin pale gold corona surrounded by a vast clean navy sky. Low dunes and distant tiny observatories give scale; no lake, orchard or boat. On the table a cloth atlas reads \"LEFT FIELD\"; the telescope case has a small \"CLUSTR GALAXY\" plate and an old navigation crate quietly reads \"PRICHAL\". An elegant original SC ligature with a four-point star is finely engraved into the sextant's broad brass side plate, tiny \"subcult.tv\" along its rim, with every line and highlight in the same printed illustration. Composition: person, awning and instruments toward the lower-right, wide dark sky and quiet dune shapes across the left. No giant word constellation, no neon digital badge, no modern UI or sci-fi action scene.",
+      "scene": "Keep the reference's vintage 1970s astronomy-book / quiet anime fusion: stippled navy, warm ochre and cream, fine hand-drawn lines, paper wear and believable brass. Preserve adult Chora's short black hair, olive utility jacket and restrained thoughtful face. New setting: a small canvas eclipse-observation camp on a remote dark desert plateau. She stands beside a low field table adjusting a brass sextant toward a huge total eclipse, its thin pale gold corona surrounded by a vast clean navy sky. Low dunes and distant tiny observatories give scale; no lake, orchard or boat. On the table a cloth atlas reads \"LEFT FIELD\"; the telescope case has a small \"CLUSTR GALAXY\" plate and an old navigation crate quietly reads \"PRICHAL\". An elegant original SC ligature with a four-point star is finely engraved into the sextant's broad brass side plate, tiny \"subcult.tv\" along its rim, with every line and highlight in the same printed illustration. Composition: person, awning and instruments toward the lower-right, wide dark sky and quiet dune shapes across the left. No giant word constellation, no neon digital badge, no modern UI or sci-fi action scene.",
+      "logo": "Fine SC star engraving on a brass field sextant"
+    },
+    {
+      "file": "17-ova-window-shift.png",
+      "title": "Pirs · Window Shift",
+      "style": "1980s mecha OVA",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "04-ova-window-shift",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/11-prichal-flight-patch.png",
+        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42"
+      },
+      "original": {
+        "file": "concepts/04-ova-window-shift.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "8ff8ae91b1a643882352f813e6d3513cb83407be7c3cbf71f156915a29b1583d"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Late-1980s mecha OVA: precise hand-drawn machinery, hard cel shadows, cream/navy/cyan panels, vermilion practical lights and fine film grain. Preserve the same adult engineer: short textured brown hair, dark rectangular glasses, blue utility suit, calm capable face. Retain Prichal docking-node and Pirs pier insignia as cloth or paint, not vector overlays. The SC mark is an original cream-and-rust flight-crew wing, woven or stenciled into equipment.\nNEW SCENE: After maintenance, the engineer rests on a low observation bench holding a mug and looking through a huge curved window at Earth's dawn line. Pirs-marked toolbox at his feet, Prichal sleeve patch. An SC wing is subtly etched into the bench's metal trim. The human scene is small; immense quiet space and pale Earthlight dominate.",
+      "scene": "After maintenance, the engineer rests on a low observation bench holding a mug and looking through a huge curved window at Earth's dawn line. Pirs-marked toolbox at his feet, Prichal sleeve patch. An SC wing is subtly etched into the bench's metal trim. The human scene is small; immense quiet space and pale Earthlight dominate.",
+      "styleAnchor": "Late-1980s mecha OVA: precise hand-drawn machinery, hard cel shadows, cream/navy/cyan panels, vermilion practical lights and fine film grain. Preserve the same adult engineer: short textured brown hair, dark rectangular glasses, blue utility suit, calm capable face. Retain Prichal docking-node and Pirs pier insignia as cloth or paint, not vector overlays. The SC mark is an original cream-and-rust flight-crew wing, woven or stenciled into equipment.",
+      "edits": [
+        {
+          "date": "2026-12-06",
+          "reason": "the figure had two right arms, one draped over the bench back and one holding the mug",
+          "tool": "Gemini generate_image (Antigravity), on a 1536x1024 full-resolution crop at x=0, y=850 of the 4K image",
+          "blend": "feathered mask over the arm area only (about 16% of the crop); all other pixels are the original upscale",
+          "prompt": "Edit this 1990s OVA anime illustration to fix an anatomical duplication error: the man in the navy blue coverall currently has two right arms. Completely remove the extra right arm draped back over the top of the blue bench—remove its navy sleeve extending left behind his shoulder, the rolled grey cuff near the upper-left, the forearm along the top of the bench, and the hanging hand in front of the blue cushion. Fill the vacated area naturally with what lies behind it: the weathered dark blue padded bench backrest with vertical cushion seams, the top edge and folds of the frayed cream towel with red stripes draped over the bench, the white panelled spacecraft wall with subtle shadow behind his shoulder, and the side of his navy coverall torso underneath the round grey shoulder patch. Keep his other right arm—the one holding the white 'SC' mug at his chest—and ensure it connects naturally from the shoulder with the round grey patch down to the elbow at his side and up through the rolled grey cuff to the hand holding the mug. Keep everything else completely unchanged: his face, glasses, hair, white undershirt, 'SC' chest insignia, pocket and pens, belt and pouch, legs, the towel's position and red stripes, the wall, cables, window, Earth, toolbox at the bottom, and the exact 1990s OVA anime linework, weathered cel-shaded texture, warm orange rim lighting, palette, and framing.",
+          "pullRequest": 1
+        }
+      ]
+    },
+    {
+      "file": "18-ova-dockside-dawn.png",
+      "title": "Pirs · Dockside Dawn",
+      "style": "1980s mecha OVA",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "02-ova-dockside-dawn",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/11-prichal-flight-patch.png",
+        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42"
+      },
+      "original": {
+        "file": "concepts/02-ova-dockside-dawn.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "b1d55c26b6f41ca40ef2a91fba096bc3080fded81a37dfa17c55ded49d7f0eda"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Late-1980s mecha OVA: precise hand-drawn machinery, hard cel shadows, cream/navy/cyan panels, vermilion practical lights and fine film grain. Preserve the same adult engineer: short textured brown hair, dark rectangular glasses, blue utility suit, calm capable face. Retain Prichal docking-node and Pirs pier insignia as cloth or paint, not vector overlays. The SC mark is an original cream-and-rust flight-crew wing, woven or stenciled into equipment.\nNEW SCENE: The engineer checks a cable connection beside a landed orbital tug in a quiet open hangar at dawn. Cream hull, articulated docking arms, blue shadows, muted coral sky. PIRS stenciled on a tool cart, PRICHAL on a hatch. SC wing painted into the cart's worn metal; tiny URL under it. Large calm hangar floor and sky.",
+      "scene": "The engineer checks a cable connection beside a landed orbital tug in a quiet open hangar at dawn. Cream hull, articulated docking arms, blue shadows, muted coral sky. PIRS stenciled on a tool cart, PRICHAL on a hatch. SC wing painted into the cart's worn metal; tiny URL under it. Large calm hangar floor and sky.",
+      "styleAnchor": "Late-1980s mecha OVA: precise hand-drawn machinery, hard cel shadows, cream/navy/cyan panels, vermilion practical lights and fine film grain. Preserve the same adult engineer: short textured brown hair, dark rectangular glasses, blue utility suit, calm capable face. Retain Prichal docking-node and Pirs pier insignia as cloth or paint, not vector overlays. The SC mark is an original cream-and-rust flight-crew wing, woven or stenciled into equipment."
+    },
+    {
+      "file": "19-citypop-beach-broadcast.png",
+      "title": "Undertow · Beach Broadcast",
+      "style": "City-pop sunset anime",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "06-citypop-beach-broadcast",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/12-undertow-neon-signature.png",
+        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1"
+      },
+      "original": {
+        "file": "concepts/06-citypop-beach-broadcast.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "0c5a02a0691f0ad1b81bd6c27feccb3944ba11ee9d9e8380e819706ad46286ac"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: 1980s city-pop anime album illustration, soft airbrushed painted color, clean delicate ink, peach/lavender/cyan atmosphere, restrained print grain. Preserve the same adult man with short textured brown hair, dark rectangular glasses, practical lavender/blue jacket and headphones. UNDERTOW sound identity and BACKLINE cases belong naturally in the scenery. The SC identity is a fluid connected record-label script rendered as neon, worn paint or printed vinyl, never a digital badge.\nNEW SCENE: He operates a modest portable mixer at a little vintage broadcast van beside an empty beach at sunset. A BACKLINE case holds the mixer; UNDERTOW is painted on the van. A small SC brush-script mark is part of its faded side panel, with URL beneath in the same paint. Huge pastel sky and calm water.",
+      "scene": "He operates a modest portable mixer at a little vintage broadcast van beside an empty beach at sunset. A BACKLINE case holds the mixer; UNDERTOW is painted on the van. A small SC brush-script mark is part of its faded side panel, with URL beneath in the same paint. Huge pastel sky and calm water.",
+      "styleAnchor": "1980s city-pop anime album illustration, soft airbrushed painted color, clean delicate ink, peach/lavender/cyan atmosphere, restrained print grain. Preserve the same adult man with short textured brown hair, dark rectangular glasses, practical lavender/blue jacket and headphones. UNDERTOW sound identity and BACKLINE cases belong naturally in the scenery. The SC identity is a fluid connected record-label script rendered as neon, worn paint or printed vinyl, never a digital badge."
+    },
+    {
+      "file": "20-citypop-first-light-balcony.png",
+      "title": "Undertow · First-Light Balcony",
+      "style": "City-pop sunset anime",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "08-citypop-first-light-balcony",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/12-undertow-neon-signature.png",
+        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1"
+      },
+      "original": {
+        "file": "concepts/08-citypop-first-light-balcony.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "0dd2d1e6a022f21f9cd4156dc63764b71d4c82e3f38beebff4ee04268ffda850"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: 1980s city-pop anime album illustration, soft airbrushed painted color, clean delicate ink, peach/lavender/cyan atmosphere, restrained print grain. Preserve the same adult man with short textured brown hair, dark rectangular glasses, practical lavender/blue jacket and headphones. UNDERTOW sound identity and BACKLINE cases belong naturally in the scenery. The SC identity is a fluid connected record-label script rendered as neon, worn paint or printed vinyl, never a digital badge.\nNEW SCENE: A new early-morning palette: pale coral sun over quiet water, soft mint plants, dusty lavender apartment balcony. He adjusts an analog radio while records and headphones sit on a low table. UNDERTOW embossed on the radio; bespoke SC script printed on a worn record sleeve in the same delicate paint and grain. Airy open sky left.",
+      "scene": "A new early-morning palette: pale coral sun over quiet water, soft mint plants, dusty lavender apartment balcony. He adjusts an analog radio while records and headphones sit on a low table. UNDERTOW embossed on the radio; bespoke SC script printed on a worn record sleeve in the same delicate paint and grain. Airy open sky left.",
+      "styleAnchor": "1980s city-pop anime album illustration, soft airbrushed painted color, clean delicate ink, peach/lavender/cyan atmosphere, restrained print grain. Preserve the same adult man with short textured brown hair, dark rectangular glasses, practical lavender/blue jacket and headphones. UNDERTOW sound identity and BACKLINE cases belong naturally in the scenery. The SC identity is a fluid connected record-label script rendered as neon, worn paint or printed vinyl, never a digital badge."
+    },
+    {
+      "file": "21-y2k-last-connection.png",
+      "title": "Headcount · Last Connection",
+      "style": "Y2K action anime / graphic graffiti",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "11-y2k-last-connection",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/13-clpr-rooftop-tag.png",
+        "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853"
+      },
+      "original": {
+        "file": "concepts/11-y2k-last-connection.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "2ee88599747aba12d151e90612802e0a2631d51dab64c761f03b14ed78495eb2"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Bold Y2K action anime / graphic graffiti: angular ink, halftone, cream/violet/turquoise blocks, orange speed cuts, purposeful motion and spacious graphic shapes. Preserve the adult brown-haired courier's rectangular glasses, dark practical jacket, clpr bag/play-triangle, orange HEADCOUNT clicker and green Chatty Cat pixelcat receiver. SC is a bespoke sharp forward-leaning graffiti/sportswear tag drawn into a surface, not pasted into the sky.\nNEW SCENE: He crosses an almost-empty elevated station platform, pressing the amber HEADCOUNT clicker while carrying his clpr bag. Long perspective, turquoise train doors, orange motion accents. A cream SC speed-tag is stitched on his jacket's outer sleeve. Purple negative-space sky and a few bold architecture shapes rather than dense text or route numbers.",
+      "scene": "He crosses an almost-empty elevated station platform, pressing the amber HEADCOUNT clicker while carrying his clpr bag. Long perspective, turquoise train doors, orange motion accents. A cream SC speed-tag is stitched on his jacket's outer sleeve. Purple negative-space sky and a few bold architecture shapes rather than dense text or route numbers.",
+      "styleAnchor": "Bold Y2K action anime / graphic graffiti: angular ink, halftone, cream/violet/turquoise blocks, orange speed cuts, purposeful motion and spacious graphic shapes. Preserve the adult brown-haired courier's rectangular glasses, dark practical jacket, clpr bag/play-triangle, orange HEADCOUNT clicker and green Chatty Cat pixelcat receiver. SC is a bespoke sharp forward-leaning graffiti/sportswear tag drawn into a surface, not pasted into the sky."
+    },
+    {
+      "file": "22-ink-listening-carriage.png",
+      "title": "Rekolekt · Listening Carriage",
+      "style": "Loose ink / pale watercolor",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "13-ink-listening-carriage",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/14-rekolekt-ink-colophon.png",
+        "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748"
+      },
+      "original": {
+        "file": "concepts/13-ink-listening-carriage.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "d78e40320f33c3830b90db975d39f70941907c002565c1e200bc661832741d91"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Loose fine ink and very pale watercolor on warm cotton paper: broken sepia-gray lines, diluted sage/lavender pigments, generous cream negative space. Preserve the adult man with short textured brown hair, rectangular glasses and a gray-lavender hoodie. Rekolekt waveform/brackets and Subsets mint tile motifs may appear on physical objects. SC is a continuous fine-pen ligature or small rubbed colophon in this same ink. No saturated corporate badge.\nNEW SCENE: He sits by an afternoon train window, annotating a transcript while a small recorder and headphones lie beside him. Subtle countryside wash, pale seat shadows. rekolekt word and bracketed-waveform mark on recorder cover. Small SC pen ligature is stamped onto the notebook back, with tiny URL. Most left area is softly washed paper.",
+      "scene": "He sits by an afternoon train window, annotating a transcript while a small recorder and headphones lie beside him. Subtle countryside wash, pale seat shadows. rekolekt word and bracketed-waveform mark on recorder cover. Small SC pen ligature is stamped onto the notebook back, with tiny URL. Most left area is softly washed paper.",
+      "styleAnchor": "Loose fine ink and very pale watercolor on warm cotton paper: broken sepia-gray lines, diluted sage/lavender pigments, generous cream negative space. Preserve the adult man with short textured brown hair, rectangular glasses and a gray-lavender hoodie. Rekolekt waveform/brackets and Subsets mint tile motifs may appear on physical objects. SC is a continuous fine-pen ligature or small rubbed colophon in this same ink. No saturated corporate badge."
+    },
+    {
+      "file": "23-punk-bookmobile-gig.png",
+      "title": "Riot Grrrl · Bookmobile Gig",
+      "style": "Punk manga / xerox / risograph",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "18-punk-bookmobile-gig",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/15-riot-xerox-masthead.png",
+        "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c"
+      },
+      "original": {
+        "file": "concepts/18-punk-bookmobile-gig.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "243f9c9b1016568719f332f55dbd760dbf1f0576554589f3884a6b93f28782f1"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Punk manga / xerox / risograph: black scratchy ink, coarse dots, torn cream paper, hot-pink and muted teal misregistration. Preserve the adult punk woman with asymmetric black-and-teal hair, confident expression, denim vest, practical clothes, piercings and paint-marked hands. RIOT GRRRL zines and Arkhiv page motifs are physical materials. SUBCULT branding is cut-and-paste headline letters or a rough SC handprint, never a clean purple logo.\nNEW SCENE: She clips small handmade zines to a string at the open back of a battered bookmobile outside a tiny music venue. Folded table, one amp and paper scraps, no crowded audience. SC is hand-painted on the van in rough black/teal ink; URL rubbed into the same panel. Keep a generous blank torn-paper sky.",
+      "scene": "She clips small handmade zines to a string at the open back of a battered bookmobile outside a tiny music venue. Folded table, one amp and paper scraps, no crowded audience. SC is hand-painted on the van in rough black/teal ink; URL rubbed into the same panel. Keep a generous blank torn-paper sky.",
+      "styleAnchor": "Punk manga / xerox / risograph: black scratchy ink, coarse dots, torn cream paper, hot-pink and muted teal misregistration. Preserve the adult punk woman with asymmetric black-and-teal hair, confident expression, denim vest, practical clothes, piercings and paint-marked hands. RIOT GRRRL zines and Arkhiv page motifs are physical materials. SUBCULT branding is cut-and-paste headline letters or a rough SC handprint, never a clean purple logo."
+    },
+    {
+      "file": "24-broadcast-rooftop-transmitter.png",
+      "title": "Spool · Rooftop Transmitter",
+      "style": "Stop-motion / CRT / broadcast",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "21-broadcast-rooftop-transmitter",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/16-spool-clay-broadcast.png",
+        "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893"
+      },
+      "original": {
+        "file": "concepts/21-broadcast-rooftop-transmitter.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "c57a218569409575b7b86f3048e6e69cfd6903a5333095c2a2d903235eb54010"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Photographed practical stop-motion broadcast clubhouse: painted clay and resin, worn wood, fuzzy fabrics, real miniature tool marks, warm lamps and plum-green CRT phosphor. Exactly one Spool: square purple cassette body, huge cream eyes, two small low tape reels, green gloves and green sneaker feet. SC is a hand-cut foam/clay channel ident transmitted through an actual curved CRT with scanlines, not a floating logo.\nNEW SCENE: Spool carefully turns a tuning knob on a little rooftop pirate-transmission rig beneath a patched fabric canopy. One curved CRT shows a tactile cream/plum/green SC clay ident and tiny URL. HASANARA label on one tape case. Small antennas, warm task lamp, distant rainy windows and a broad dark night sky, entire puppet safely inset.",
+      "scene": "Spool carefully turns a tuning knob on a little rooftop pirate-transmission rig beneath a patched fabric canopy. One curved CRT shows a tactile cream/plum/green SC clay ident and tiny URL. HASANARA label on one tape case. Small antennas, warm task lamp, distant rainy windows and a broad dark night sky, entire puppet safely inset.",
+      "styleAnchor": "Photographed practical stop-motion broadcast clubhouse: painted clay and resin, worn wood, fuzzy fabrics, real miniature tool marks, warm lamps and plum-green CRT phosphor. Exactly one Spool: square purple cassette body, huge cream eyes, two small low tape reels, green gloves and green sneaker feet. SC is a hand-cut foam/clay channel ident transmitted through an actual curved CRT with scanlines, not a floating logo."
+    },
+    {
+      "file": "25-gouache-window-practice.png",
+      "title": "Metronome + Tuner · Window Practice",
+      "style": "Graphic gouache / music anime",
+      "projects": null,
+      "round": "round-7",
+      "sourceId": "26-gouache-window-practice",
+      "tool": "Codex built-in imagegen",
+      "reference": {
+        "path": "round-3/concepts/17-metronome-amp-badge.png",
+        "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b"
+      },
+      "original": {
+        "file": "concepts/26-gouache-window-practice.png",
+        "width": 1586,
+        "height": 992,
+        "sha256": "6fad32cff7d45369067ac0de2600a26e8c29cb55137722a60ea6f5fde62d2781"
+      },
+      "prompt": "One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small \"subcult.tv\" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.\nSTYLE AND IDENTITY: Graphic gouache / music anime: broad confident dry brushstrokes, warm burnt-orange light, charcoal shadows, rough paper and angular painted instruments. Guitarist may be shown through expressive playing hands and practical clothes; no need to invent a celebrity. One small recognizable purple cassette Spool with cream eyes, two low reels and green gloves/shoes may listen nearby. SC is a worn cream-enamel equipment-maker emblem or painted stencil on gear, matched to this gouache medium.\nNEW SCENE: New cool early-morning light through a narrow window: guitar player's hands practice a chord while a wooden metronome and tuner sit on the sill. Spool listens from a low speaker. Keep the graphic dry gouache even in dusty blue/ochre palette. SC cream maker badge on the speaker, URL painted on its rim; sparse props and broad quiet wall.",
+      "scene": "New cool early-morning light through a narrow window: guitar player's hands practice a chord while a wooden metronome and tuner sit on the sill. Spool listens from a low speaker. Keep the graphic dry gouache even in dusty blue/ochre palette. SC cream maker badge on the speaker, URL painted on its rim; sparse props and broad quiet wall.",
+      "styleAnchor": "Graphic gouache / music anime: broad confident dry brushstrokes, warm burnt-orange light, charcoal shadows, rough paper and angular painted instruments. Guitarist may be shown through expressive playing hands and practical clothes; no need to invent a celebrity. One small recognizable purple cassette Spool with cream eyes, two low reels and green gloves/shoes may listen nearby. SC is a worn cream-enamel equipment-maker emblem or painted stencil on gear, matched to this gouache medium."
+    }
+  ]
+}
