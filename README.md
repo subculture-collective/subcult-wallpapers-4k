@@ -16,9 +16,9 @@ Twenty-five SUBCULT desktop wallpapers at 3840×2400 (16:10), numbered in rotati
 3. **Edits.** `17-ova-window-shift.png` was corrected on 2026-12-06: the figure had two right arms, and the one draped over the bench was removed (#1).
    - Gemini's image tool edited a full-resolution crop.
    - The edit was blended back over the arm area only; every other pixel is the original upscale.
-   - The edit prompt is under `edits` in `prompts/prompts.json`.
+   - The edit prompt is under `edits` in `prompts/prompts.json`, and the blend script is [edits/17-ova-window-shift/blend.py](edits/17-ova-window-shift/blend.py). The unedited upscale is in the history before #1.
 
-The reference images and the earlier rounds are not in this repository. They stay in the generation project on `sputnik`, and `prompts/prompts.json` identifies each reference by its path and SHA-256.
+The 22 reference images are in [prompts/references](prompts/references), named after their round and concept; each matches the SHA-256 in `prompts/prompts.json`. They are concept-resolution images from earlier rounds of the same project. The earlier rounds, the Canva character sheets behind round 2, and the originals that were not upscaled stay in the generation project.
 
 ## License
 

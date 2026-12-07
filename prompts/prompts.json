@@ -14,7 +14,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/01-acid-club-mark.png",
-        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42"
+        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42",
+        "file": "prompts/references/round-3-01-acid-club-mark.png"
       },
       "original": {
         "file": "concepts/01-acid-negative-space.png",
@@ -36,7 +37,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/01-acid-club-mark.png",
-        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42"
+        "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42",
+        "file": "prompts/references/round-3-01-acid-club-mark.png"
       },
       "original": {
         "file": "concepts/30-acid-hinge-cut.png",
@@ -61,7 +63,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/02-ghost-tape-imprint.png",
-        "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38"
+        "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38",
+        "file": "prompts/references/round-3-02-ghost-tape-imprint.png"
       },
       "original": {
         "file": "concepts/02-ghost-tape-tidal-current.png",
@@ -86,7 +89,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/03-spool-riso-seal.png",
-        "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620"
+        "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620",
+        "file": "prompts/references/round-3-03-spool-riso-seal.png"
       },
       "original": {
         "file": "concepts/03-riso-spool-rainy-listening.png",
@@ -108,7 +112,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/04-midnight-bench-stencil.png",
-        "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d"
+        "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d",
+        "file": "prompts/references/round-3-04-midnight-bench-stencil.png"
       },
       "original": {
         "file": "concepts/36-midnight-tide-archive.png",
@@ -132,7 +137,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "concepts/04-midnight-preservation.png",
-        "sha256": "6f58b849c2ce1d87a7c5d7c5e8de2f225f96504a074b45913390d2198d879f9e"
+        "sha256": "6f58b849c2ce1d87a7c5d7c5e8de2f225f96504a074b45913390d2198d879f9e",
+        "file": "prompts/references/round-1-04-midnight-preservation.png"
       },
       "original": {
         "file": "concepts/04-midnight-bench-stencil.png",
@@ -156,7 +162,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "concepts/05-spool-lunar-workshop.png",
-        "sha256": "807911e01e714f2e88e925fb4b923f9c84650fe9b32573965c1577e0cf00eee8"
+        "sha256": "807911e01e714f2e88e925fb4b923f9c84650fe9b32573965c1577e0cf00eee8",
+        "file": "prompts/references/round-1-05-spool-lunar-workshop.png"
       },
       "original": {
         "file": "concepts/05-lunar-stitched-mark.png",
@@ -180,7 +187,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-2/concepts/07-natural-moth.png",
-        "sha256": "78beddeb3afa9ec38d961c8ae52e7b7225d75ee5a9405da06b4e57c0aa201e91"
+        "sha256": "78beddeb3afa9ec38d961c8ae52e7b7225d75ee5a9405da06b4e57c0aa201e91",
+        "file": "prompts/references/round-2-07-natural-moth.png"
       },
       "original": {
         "file": "concepts/06-moth-botanical-sigil.png",
@@ -206,7 +214,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/07-arkhiv-cel-insignia.png",
-        "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2"
+        "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2",
+        "file": "prompts/references/round-3-07-arkhiv-cel-insignia.png"
       },
       "original": {
         "file": "concepts/07-cel-arkhiv-last-train.png",
@@ -232,7 +241,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-4/concepts/07-cel-arkhiv-last-train.png",
-        "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50"
+        "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50",
+        "file": "prompts/references/round-4-07-cel-arkhiv-last-train.png"
       },
       "original": {
         "file": "concepts/03-cel-arkhiv-harbor-crossing.png",
@@ -260,7 +270,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/08-common-room-sewn-signature.png",
-        "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae"
+        "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae",
+        "file": "prompts/references/round-3-08-common-room-sewn-signature.png"
       },
       "original": {
         "file": "concepts/08-watercolor-after-the-rain.png",
@@ -287,7 +298,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-4/concepts/08-watercolor-after-the-rain.png",
-        "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2"
+        "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2",
+        "file": "prompts/references/round-4-08-watercolor-after-the-rain.png"
       },
       "original": {
         "file": "concepts/06-watercolor-winter-print-night.png",
@@ -314,7 +326,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-2/concepts/14-subcult-os-noir.png",
-        "sha256": "480dcc4330db41d640f524479c8938da0ff09c476dc7f88a95a41c9044c3580c"
+        "sha256": "480dcc4330db41d640f524479c8938da0ff09c476dc7f88a95a41c9044c3580c",
+        "file": "prompts/references/round-2-14-subcult-os-noir.png"
       },
       "original": {
         "file": "concepts/09-noir-phosphor-monogram.png",
@@ -336,7 +349,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/09-noir-phosphor-monogram.png",
-        "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d"
+        "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d",
+        "file": "prompts/references/round-3-09-noir-phosphor-monogram.png"
       },
       "original": {
         "file": "concepts/39-noir-platform-terminal.png",
@@ -363,7 +377,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-4/concepts/10-cosmic-common-orbit.png",
-        "sha256": "60d6a7148870877f996c63ef5f45d5f2342865aaa647240dc793662a07218a6c"
+        "sha256": "60d6a7148870877f996c63ef5f45d5f2342865aaa647240dc793662a07218a6c",
+        "file": "prompts/references/round-4-10-cosmic-common-orbit.png"
       },
       "original": {
         "file": "concepts/07-cosmic-orrery-ferry.png",
@@ -390,7 +405,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/10-galaxy-astrolabe-crest.png",
-        "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda"
+        "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda",
+        "file": "prompts/references/round-3-10-galaxy-astrolabe-crest.png"
       },
       "original": {
         "file": "concepts/10-cosmic-desert-eclipse-station.png",
@@ -412,7 +428,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/11-prichal-flight-patch.png",
-        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42"
+        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42",
+        "file": "prompts/references/round-3-11-prichal-flight-patch.png"
       },
       "original": {
         "file": "concepts/04-ova-window-shift.png",
@@ -430,7 +447,8 @@
           "tool": "Gemini generate_image (Antigravity), on a 1536x1024 full-resolution crop at x=0, y=850 of the 4K image",
           "blend": "feathered mask over the arm area only (about 16% of the crop); all other pixels are the original upscale",
           "prompt": "Edit this 1990s OVA anime illustration to fix an anatomical duplication error: the man in the navy blue coverall currently has two right arms. Completely remove the extra right arm draped back over the top of the blue bench—remove its navy sleeve extending left behind his shoulder, the rolled grey cuff near the upper-left, the forearm along the top of the bench, and the hanging hand in front of the blue cushion. Fill the vacated area naturally with what lies behind it: the weathered dark blue padded bench backrest with vertical cushion seams, the top edge and folds of the frayed cream towel with red stripes draped over the bench, the white panelled spacecraft wall with subtle shadow behind his shoulder, and the side of his navy coverall torso underneath the round grey shoulder patch. Keep his other right arm—the one holding the white 'SC' mug at his chest—and ensure it connects naturally from the shoulder with the round grey patch down to the elbow at his side and up through the rolled grey cuff to the hand holding the mug. Keep everything else completely unchanged: his face, glasses, hair, white undershirt, 'SC' chest insignia, pocket and pens, belt and pouch, legs, the towel's position and red stripes, the wall, cables, window, Earth, toolbox at the bottom, and the exact 1990s OVA anime linework, weathered cel-shaded texture, warm orange rim lighting, palette, and framing.",
-          "pullRequest": 1
+          "pullRequest": 1,
+          "script": "edits/17-ova-window-shift/blend.py"
         }
       ]
     },
@@ -444,7 +462,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/11-prichal-flight-patch.png",
-        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42"
+        "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42",
+        "file": "prompts/references/round-3-11-prichal-flight-patch.png"
       },
       "original": {
         "file": "concepts/02-ova-dockside-dawn.png",
@@ -466,7 +485,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/12-undertow-neon-signature.png",
-        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1"
+        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1",
+        "file": "prompts/references/round-3-12-undertow-neon-signature.png"
       },
       "original": {
         "file": "concepts/06-citypop-beach-broadcast.png",
@@ -488,7 +508,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/12-undertow-neon-signature.png",
-        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1"
+        "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1",
+        "file": "prompts/references/round-3-12-undertow-neon-signature.png"
       },
       "original": {
         "file": "concepts/08-citypop-first-light-balcony.png",
@@ -510,7 +531,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/13-clpr-rooftop-tag.png",
-        "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853"
+        "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853",
+        "file": "prompts/references/round-3-13-clpr-rooftop-tag.png"
       },
       "original": {
         "file": "concepts/11-y2k-last-connection.png",
@@ -532,7 +554,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/14-rekolekt-ink-colophon.png",
-        "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748"
+        "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748",
+        "file": "prompts/references/round-3-14-rekolekt-ink-colophon.png"
       },
       "original": {
         "file": "concepts/13-ink-listening-carriage.png",
@@ -554,7 +577,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/15-riot-xerox-masthead.png",
-        "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c"
+        "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c",
+        "file": "prompts/references/round-3-15-riot-xerox-masthead.png"
       },
       "original": {
         "file": "concepts/18-punk-bookmobile-gig.png",
@@ -576,7 +600,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/16-spool-clay-broadcast.png",
-        "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893"
+        "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893",
+        "file": "prompts/references/round-3-16-spool-clay-broadcast.png"
       },
       "original": {
         "file": "concepts/21-broadcast-rooftop-transmitter.png",
@@ -598,7 +623,8 @@
       "tool": "Codex built-in imagegen",
       "reference": {
         "path": "round-3/concepts/17-metronome-amp-badge.png",
-        "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b"
+        "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b",
+        "file": "prompts/references/round-3-17-metronome-amp-badge.png"
       },
       "original": {
         "file": "concepts/26-gouache-window-practice.png",

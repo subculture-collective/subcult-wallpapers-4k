@@ -4,7 +4,7 @@ The exact briefs that generated each wallpaper, in rotation order. Every image w
 
 ## 01-acid-negative-space.png
 
-**Acid · Negative Space Transmission**: Minimal acid / club print. Round 4, source id `01-acid-negative-space`. Reference: `round-3/concepts/01-acid-club-mark.png`.
+**Acid · Negative Space Transmission**: Minimal acid / club print. Round 4, source id `01-acid-negative-space`. Reference: [round-3/concepts/01-acid-club-mark.png](prompts/references/round-3-01-acid-club-mark.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL "subcult.tv" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.
@@ -13,7 +13,7 @@ Make a spare underground club-print wallpaper on almost-black plum paper. Replac
 
 ## 02-acid-hinge-cut.png
 
-**Acid · Hinge Cut**: Minimal acid / club print. Round 7, source id `30-acid-hinge-cut`. Reference: `round-3/concepts/01-acid-club-mark.png`.
+**Acid · Hinge Cut**: Minimal acid / club print. Round 7, source id `30-acid-hinge-cut`. Reference: [round-3/concepts/01-acid-club-mark.png](prompts/references/round-3-01-acid-club-mark.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -23,7 +23,7 @@ NEW SCENE: Two angular acid-green trapezoid print planes meet at a narrow diagon
 
 ## 03-ghost-tape-tidal-current.png
 
-**Ghost Tape · Tidal Current**: VHS / translucent tape abstraction. Round 4, source id `02-ghost-tape-tidal-current`. Reference: `round-3/concepts/02-ghost-tape-imprint.png`.
+**Ghost Tape · Tidal Current**: VHS / translucent tape abstraction. Round 4, source id `02-ghost-tape-tidal-current`. Reference: [round-3/concepts/02-ghost-tape-imprint.png](prompts/references/round-3-02-ghost-tape-imprint.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL "subcult.tv" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.
@@ -32,7 +32,7 @@ Use the same translucent lavender tape, ghosted scanlines, coarse halftone and p
 
 ## 04-riso-spool-rainy-listening.png
 
-**Spool · Rainy Listening Bench**: Risograph / record-label print. Round 6, source id `03-riso-spool-rainy-listening`. Reference: `round-3/concepts/03-spool-riso-seal.png`.
+**Spool · Rainy Listening Bench**: Risograph / record-label print. Round 6, source id `03-riso-spool-rainy-listening`. Reference: [round-3/concepts/03-spool-riso-seal.png](prompts/references/round-3-03-spool-riso-seal.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished full-bleed landscape 16:10 desktop wallpaper concept. Image 1 is the STYLE, MATERIAL and recurring-character REFERENCE only, not an edit target or a layout to duplicate. Create a genuinely new composition within that art family. Keep named characters recognizable and adult humans adult. Give the desktop one clear focal area and generous calm space; complete subjects and important branding must be inset at least 7% from every edge. Let background scenery continue naturally to the edges. Branding must belong to the artwork: an original readable SC or SUBCULT mark made with the same ink, stitch, paint, engraving, print grain or phosphor as the scene, shaded in its perspective and light. Adapt brand colors to the art. No pasted-on polished purple SC circle, corporate URL lockup, watermark, software frame, outer poster border or sheet of alternatives. Small "subcult.tv" and a few project names are welcome as physical details. No numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS", no decorative status captions or giant text blocks. Deliver one wallpaper only.
@@ -41,7 +41,7 @@ Translate exactly one Spool into the same hand-pulled risograph: square purple c
 
 ## 05-midnight-tide-archive.png
 
-**Midnight Preservation · Tide Archive**: Painted archive / cel Spool. Round 7, source id `36-midnight-tide-archive`. Reference: `round-3/concepts/04-midnight-bench-stencil.png`.
+**Midnight Preservation · Tide Archive**: Painted archive / cel Spool. Round 7, source id `36-midnight-tide-archive`. Reference: [round-3/concepts/04-midnight-bench-stencil.png](prompts/references/round-3-04-midnight-bench-stencil.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -51,7 +51,7 @@ NEW SCENE: Spool stands beneath the lamp of an old coastal archive signal room, 
 
 ## 06-midnight-bench-stencil.png
 
-**Midnight Preservation · Workshop Stencil**: Painted archive / cel Spool. Round 3, source id `04-midnight-bench-stencil`. Reference: `concepts/04-midnight-preservation.png`.
+**Midnight Preservation · Workshop Stencil**: Painted archive / cel Spool. Round 3, source id `04-midnight-bench-stencil`. Reference: [concepts/04-midnight-preservation.png](prompts/references/round-1-04-midnight-preservation.png).
 
 ```text
 Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no "03 / ARCHIVE" or "05 / PRESS", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.
@@ -60,7 +60,7 @@ Keep the vast midnight archive aisle, window, shelves, tiny purple Spool and war
 
 ## 07-lunar-stitched-mark.png
 
-**Lunar Workshop · Sewn by Spool**: Stop-motion / handmade miniature. Round 3, source id `05-lunar-stitched-mark`. Reference: `concepts/05-spool-lunar-workshop.png`.
+**Lunar Workshop · Sewn by Spool**: Stop-motion / handmade miniature. Round 3, source id `05-lunar-stitched-mark`. Reference: [concepts/05-spool-lunar-workshop.png](prompts/references/round-1-05-spool-lunar-workshop.png).
 
 ```text
 Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no "03 / ARCHIVE" or "05 / PRESS", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.
@@ -69,7 +69,7 @@ Preserve the practical miniature, tactile clay/resin Spool, moon crescent, repai
 
 ## 08-moth-botanical-sigil.png
 
-**Natural Moth · Botanical Imprint**: Engraved botanical / scratchboard. Round 3, source id `06-moth-botanical-sigil`. Reference: `round-2/concepts/07-natural-moth.png`.
+**Natural Moth · Botanical Imprint**: Engraved botanical / scratchboard. Round 3, source id `06-moth-botanical-sigil`. Reference: [round-2/concepts/07-natural-moth.png](prompts/references/round-2-07-natural-moth.png).
 
 ```text
 Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no "03 / ARCHIVE" or "05 / PRESS", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.
@@ -78,7 +78,7 @@ Keep the entirely natural moth, organic eyespots and feathered antennae, floatin
 
 ## 09-cel-arkhiv-last-train.png
 
-**Arkhiv · Last Archive Train**: 1990s cel anime. Round 4, source id `07-cel-arkhiv-last-train`. Reference: `round-3/concepts/07-arkhiv-cel-insignia.png`.
+**Arkhiv · Last Archive Train**: 1990s cel anime. Round 4, source id `07-cel-arkhiv-last-train`. Reference: [round-3/concepts/07-arkhiv-cel-insignia.png](prompts/references/round-3-07-arkhiv-cel-insignia.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL "subcult.tv" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.
@@ -87,7 +87,7 @@ An early-1990s hand-drawn cel anime film still with clean ink contours, hard lim
 
 ## 10-cel-arkhiv-harbor-crossing.png
 
-**Arkhiv · Harbor Crossing**: None. Round 5, source id `03-cel-arkhiv-harbor-crossing`. Reference: `round-4/concepts/07-cel-arkhiv-last-train.png`.
+**Arkhiv · Harbor Crossing**: None. Round 5, source id `03-cel-arkhiv-harbor-crossing`. Reference: [round-4/concepts/07-cel-arkhiv-last-train.png](prompts/references/round-4-07-cel-arkhiv-last-train.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small "subcult.tv" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.
@@ -96,7 +96,7 @@ Keep the early-1990s hand-inked cel anime, hard economical shadows, industrial p
 
 ## 11-watercolor-after-the-rain.png
 
-**The Common House · After the Rain**: Watercolor slice of life. Round 4, source id `08-watercolor-after-the-rain`. Reference: `round-3/concepts/08-common-room-sewn-signature.png`.
+**The Common House · After the Rain**: Watercolor slice of life. Round 4, source id `08-watercolor-after-the-rain`. Reference: [round-3/concepts/08-common-room-sewn-signature.png](prompts/references/round-3-08-common-room-sewn-signature.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished landscape 16:10 desktop wallpaper concept, full-bleed. Image 1 is a STYLE AND IDENTITY REFERENCE from an approved SUBCULT wallpaper, not an edit target and not a composition to duplicate. Make a genuinely different new scene/composition within that same art family, rather than recoloring or reusing the existing image. Preserve any named recurring character's recognizable face/body/clothes as specified. Main subjects, complete silhouettes and small branding must be safely inset at least 7% from image edges; leave generous calm areas for desktop windows. Branding guideline: invent a distinctive SC or SUBCULT mark in the SAME medium as the art, integrated into an object, texture or the composition's print language. Adapt its color/material to this picture, with readable initials. NO floating polished purple circular SC badge, corporate corner lockup or pasted-on digital watermark. The URL "subcult.tv" is welcome only when it belongs naturally in the same medium and stays small. Project names are allowed as part of scene objects; no giant text blocks, no numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS". No software UI frames, presentation sheet, collage of alternatives or outer poster border. Deliver only one wallpaper.
@@ -105,7 +105,7 @@ Use the reference's warm hand-painted watercolor slice-of-life anime, fine loose
 
 ## 12-watercolor-winter-print-night.png
 
-**The Common House · Winter Print Night**: None. Round 5, source id `06-watercolor-winter-print-night`. Reference: `round-4/concepts/08-watercolor-after-the-rain.png`.
+**The Common House · Winter Print Night**: None. Round 5, source id `06-watercolor-winter-print-night`. Reference: [round-4/concepts/08-watercolor-after-the-rain.png](prompts/references/round-4-08-watercolor-after-the-rain.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small "subcult.tv" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.
@@ -114,7 +114,7 @@ A new intimate winter-night scene in the approved loose watercolor anime style: 
 
 ## 13-noir-phosphor-monogram.png
 
-**Subcult OS · Phosphor Signature**: Neo-noir / CRT cel anime. Round 3, source id `09-noir-phosphor-monogram`. Reference: `round-2/concepts/14-subcult-os-noir.png`.
+**Subcult OS · Phosphor Signature**: Neo-noir / CRT cel anime. Round 3, source id `09-noir-phosphor-monogram`. Reference: [round-2/concepts/14-subcult-os-noir.png](prompts/references/round-2-14-subcult-os-noir.png).
 
 ```text
 Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no "03 / ARCHIVE" or "05 / PRESS", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.
@@ -123,7 +123,7 @@ Preserve the adult operator's face, glasses, typing hands, rainy night window, v
 
 ## 14-noir-platform-terminal.png
 
-**Subcult OS · Platform Terminal**: Neo-noir / CRT cel anime. Round 7, source id `39-noir-platform-terminal`. Reference: `round-3/concepts/09-noir-phosphor-monogram.png`.
+**Subcult OS · Platform Terminal**: Neo-noir / CRT cel anime. Round 7, source id `39-noir-platform-terminal`. Reference: [round-3/concepts/09-noir-phosphor-monogram.png](prompts/references/round-3-09-noir-phosphor-monogram.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -133,7 +133,7 @@ NEW SCENE: The operator repairs a small rugged terminal beneath a closed station
 
 ## 15-cosmic-orrery-ferry.png
 
-**Clustr Galaxy · The Orrery Ferry**: None. Round 5, source id `07-cosmic-orrery-ferry`. Reference: `round-4/concepts/10-cosmic-common-orbit.png`.
+**Clustr Galaxy · The Orrery Ferry**: None. Round 5, source id `07-cosmic-orrery-ferry`. Reference: [round-4/concepts/10-cosmic-common-orbit.png](prompts/references/round-4-10-cosmic-common-orbit.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished full-bleed 16:10 landscape desktop wallpaper concept. Image 1 is a STYLE, recurring-character and MATERIAL REFERENCE, not an edit target or a layout to copy. Create a new scene within this approved art family, with a genuinely different composition and narrative moment. Preserve recurring characters' recognizable identities. Make the picture beautiful and useful behind desktop windows: one clear focal area, generous quieter space, complete main subjects and important branding safely inset at least 7% from all edges. Let background scenery continue naturally to the edges. SUBCULT identity must be an original SC or SUBCULT mark made from the same material and drawn in the same medium as the picture: stitch, print, stencil, carved metal, painted sign or luminous screen. Adapt the logo's color to the art. Do not paste on a crisp purple circular SC badge, a separate digital URL lockup or any watermark. Small "subcult.tv" is welcome only where it naturally belongs. Use project names sparingly and correctly, as physical labels/signs. Never add numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS", giant status captions, software chrome, poster borders, collages or comparison sheets. Only the finished wallpaper.
@@ -142,7 +142,7 @@ Use the same vintage 1970s astronomy-book illustration with subtle anime faces: 
 
 ## 16-cosmic-desert-eclipse-station.png
 
-**Clustr Galaxy · Eclipse Station**: Cosmic illustration / vintage astronomy anime. Round 6, source id `10-cosmic-desert-eclipse-station`. Reference: `round-3/concepts/10-galaxy-astrolabe-crest.png`.
+**Clustr Galaxy · Eclipse Station**: Cosmic illustration / vintage astronomy anime. Round 6, source id `10-cosmic-desert-eclipse-station`. Reference: [round-3/concepts/10-galaxy-astrolabe-crest.png](prompts/references/round-3-10-galaxy-astrolabe-crest.png).
 
 ```text
 Use case: stylized-concept. Asset type: ONE finished full-bleed landscape 16:10 desktop wallpaper concept. Image 1 is the STYLE, MATERIAL and recurring-character REFERENCE only, not an edit target or a layout to duplicate. Create a genuinely new composition within that art family. Keep named characters recognizable and adult humans adult. Give the desktop one clear focal area and generous calm space; complete subjects and important branding must be inset at least 7% from every edge. Let background scenery continue naturally to the edges. Branding must belong to the artwork: an original readable SC or SUBCULT mark made with the same ink, stitch, paint, engraving, print grain or phosphor as the scene, shaded in its perspective and light. Adapt brand colors to the art. No pasted-on polished purple SC circle, corporate URL lockup, watermark, software frame, outer poster border or sheet of alternatives. Small "subcult.tv" and a few project names are welcome as physical details. No numbered workspace/category labels such as "03 / ARCHIVE" or "05 / PRESS", no decorative status captions or giant text blocks. Deliver one wallpaper only.
@@ -151,7 +151,7 @@ Keep the reference's vintage 1970s astronomy-book / quiet anime fusion: stippled
 
 ## 17-ova-window-shift.png
 
-**Pirs · Window Shift**: 1980s mecha OVA. Round 7, source id `04-ova-window-shift`. Reference: `round-3/concepts/11-prichal-flight-patch.png`.
+**Pirs · Window Shift**: 1980s mecha OVA. Round 7, source id `04-ova-window-shift`. Reference: [round-3/concepts/11-prichal-flight-patch.png](prompts/references/round-3-11-prichal-flight-patch.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -161,7 +161,7 @@ NEW SCENE: After maintenance, the engineer rests on a low observation bench hold
 
 ## 18-ova-dockside-dawn.png
 
-**Pirs · Dockside Dawn**: 1980s mecha OVA. Round 7, source id `02-ova-dockside-dawn`. Reference: `round-3/concepts/11-prichal-flight-patch.png`.
+**Pirs · Dockside Dawn**: 1980s mecha OVA. Round 7, source id `02-ova-dockside-dawn`. Reference: [round-3/concepts/11-prichal-flight-patch.png](prompts/references/round-3-11-prichal-flight-patch.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -171,7 +171,7 @@ NEW SCENE: The engineer checks a cable connection beside a landed orbital tug in
 
 ## 19-citypop-beach-broadcast.png
 
-**Undertow · Beach Broadcast**: City-pop sunset anime. Round 7, source id `06-citypop-beach-broadcast`. Reference: `round-3/concepts/12-undertow-neon-signature.png`.
+**Undertow · Beach Broadcast**: City-pop sunset anime. Round 7, source id `06-citypop-beach-broadcast`. Reference: [round-3/concepts/12-undertow-neon-signature.png](prompts/references/round-3-12-undertow-neon-signature.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -181,7 +181,7 @@ NEW SCENE: He operates a modest portable mixer at a little vintage broadcast van
 
 ## 20-citypop-first-light-balcony.png
 
-**Undertow · First-Light Balcony**: City-pop sunset anime. Round 7, source id `08-citypop-first-light-balcony`. Reference: `round-3/concepts/12-undertow-neon-signature.png`.
+**Undertow · First-Light Balcony**: City-pop sunset anime. Round 7, source id `08-citypop-first-light-balcony`. Reference: [round-3/concepts/12-undertow-neon-signature.png](prompts/references/round-3-12-undertow-neon-signature.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -191,7 +191,7 @@ NEW SCENE: A new early-morning palette: pale coral sun over quiet water, soft mi
 
 ## 21-y2k-last-connection.png
 
-**Headcount · Last Connection**: Y2K action anime / graphic graffiti. Round 7, source id `11-y2k-last-connection`. Reference: `round-3/concepts/13-clpr-rooftop-tag.png`.
+**Headcount · Last Connection**: Y2K action anime / graphic graffiti. Round 7, source id `11-y2k-last-connection`. Reference: [round-3/concepts/13-clpr-rooftop-tag.png](prompts/references/round-3-13-clpr-rooftop-tag.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -201,7 +201,7 @@ NEW SCENE: He crosses an almost-empty elevated station platform, pressing the am
 
 ## 22-ink-listening-carriage.png
 
-**Rekolekt · Listening Carriage**: Loose ink / pale watercolor. Round 7, source id `13-ink-listening-carriage`. Reference: `round-3/concepts/14-rekolekt-ink-colophon.png`.
+**Rekolekt · Listening Carriage**: Loose ink / pale watercolor. Round 7, source id `13-ink-listening-carriage`. Reference: [round-3/concepts/14-rekolekt-ink-colophon.png](prompts/references/round-3-14-rekolekt-ink-colophon.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -211,7 +211,7 @@ NEW SCENE: He sits by an afternoon train window, annotating a transcript while a
 
 ## 23-punk-bookmobile-gig.png
 
-**Riot Grrrl · Bookmobile Gig**: Punk manga / xerox / risograph. Round 7, source id `18-punk-bookmobile-gig`. Reference: `round-3/concepts/15-riot-xerox-masthead.png`.
+**Riot Grrrl · Bookmobile Gig**: Punk manga / xerox / risograph. Round 7, source id `18-punk-bookmobile-gig`. Reference: [round-3/concepts/15-riot-xerox-masthead.png](prompts/references/round-3-15-riot-xerox-masthead.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -221,7 +221,7 @@ NEW SCENE: She clips small handmade zines to a string at the open back of a batt
 
 ## 24-broadcast-rooftop-transmitter.png
 
-**Spool · Rooftop Transmitter**: Stop-motion / CRT / broadcast. Round 7, source id `21-broadcast-rooftop-transmitter`. Reference: `round-3/concepts/16-spool-clay-broadcast.png`.
+**Spool · Rooftop Transmitter**: Stop-motion / CRT / broadcast. Round 7, source id `21-broadcast-rooftop-transmitter`. Reference: [round-3/concepts/16-spool-clay-broadcast.png](prompts/references/round-3-16-spool-clay-broadcast.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
@@ -231,7 +231,7 @@ NEW SCENE: Spool carefully turns a tuning knob on a little rooftop pirate-transm
 
 ## 25-gouache-window-practice.png
 
-**Metronome + Tuner · Window Practice**: Graphic gouache / music anime. Round 7, source id `26-gouache-window-practice`. Reference: `round-3/concepts/17-metronome-amp-badge.png`.
+**Metronome + Tuner · Window Practice**: Graphic gouache / music anime. Round 7, source id `26-gouache-window-practice`. Reference: [round-3/concepts/17-metronome-amp-badge.png](prompts/references/round-3-17-metronome-amp-badge.png).
 
 ```text
 One finished full-bleed 16:10 landscape desktop wallpaper. Image 1 is a STYLE, MATERIAL and CHARACTER reference, not a composition to copy. Make a distinctly new scene. Keep recurring characters recognizable. Human characters are adults. Allow calm negative space for desktop windows, a clear focal area, complete subjects and branding well inset. Invent an SC or SUBCULT logo that belongs to this artwork's own medium and perspective; small "subcult.tv" may be part of the same object or print. Never paste on a polished purple circle or digital corner lockup. No numbered workspace/category captions, status banners, poster borders, watermark, software chrome or sheet of alternatives. Sparse readable project names may appear on physical objects. Only one wallpaper.
