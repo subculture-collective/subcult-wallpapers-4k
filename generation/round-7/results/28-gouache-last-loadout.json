@@ -1,0 +1,13 @@
+{
+  "id": "28-gouache-last-loadout",
+  "rootId": "17-metronome-amp-badge",
+  "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-59d1fec6-d18d-4037-9f91-cdb80a178e59.png",
+  "file": "concepts/28-gouache-last-loadout-v2.png",
+  "supersededSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-76295dec-502c-4662-bdcf-593d60432c2f.png",
+  "revisionPrompt": "Use case: precise-object-edit. Image 1 is the EDIT TARGET. Correct the musician's anatomy ONLY: there are currently THREE arms/hands gripping the case. A single musician must have exactly TWO arms and TWO hands, anatomically connected to the same upper body. REMOVE the extra CENTRAL forearm and central hand gripping the middle of the case, and remove that redundant middle handle. Keep the two outer hands: one holding the left case handle, one holding the right case handle. Restore the dark painted shirt/background where the extra limb was. Make the remaining arm connections natural. Keep the case's SC emblem, subcult.tv and BACKLINE text; Spool and his headphones, speaker, guitar, stage, doorway, colors, dry gouache brushwork, framing and quiet right-hand space unchanged. Do not add any person, hand, arm, text or new object. One finished wallpaper.",
+  "width": 1585,
+  "height": 992,
+  "sha256": "c80ef147e2af77a068ce21ca0f757679093205d8e5b2cf0caca397de0116391d",
+  "integrityChecked": true,
+  "supersededFile": "superseded/28-gouache-last-loadout-extra-arm.png"
+}
