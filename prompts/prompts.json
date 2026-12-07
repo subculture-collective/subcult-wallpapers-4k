@@ -1,5 +1,5 @@
 {
-  "source": "subcult-wallpapers-2026-11-05 generation project on sputnik (~/Work/Lab), rounds 3-7",
+  "source": "the generation project, included in full under generation/ (rounds 3-7 for these 25)",
   "note": "prompt is the exact brief sent to the image tool together with the reference image. original is the 1586x992 generated image before upscaling.",
   "wallpapers": [
     {
@@ -15,10 +15,10 @@
       "reference": {
         "path": "round-3/concepts/01-acid-club-mark.png",
         "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42",
-        "file": "prompts/references/round-3-01-acid-club-mark.png"
+        "file": "generation/round-3/concepts/01-acid-club-mark.png"
       },
       "original": {
-        "file": "concepts/01-acid-negative-space.png",
+        "file": "generation/round-4/concepts/01-acid-negative-space.png",
         "width": 1586,
         "height": 992,
         "sha256": "daa33fb06b65990a456b75c87e5d9d8a1a615f1491d202f60d6d8f0046eb4ae2"
@@ -38,10 +38,10 @@
       "reference": {
         "path": "round-3/concepts/01-acid-club-mark.png",
         "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42",
-        "file": "prompts/references/round-3-01-acid-club-mark.png"
+        "file": "generation/round-3/concepts/01-acid-club-mark.png"
       },
       "original": {
-        "file": "concepts/30-acid-hinge-cut.png",
+        "file": "generation/round-7/concepts/30-acid-hinge-cut.png",
         "width": 1586,
         "height": 992,
         "sha256": "45814d8cb4fb2d60e512cc87d7be6d5fda9cafa999e9d73a29c19c601fb96d12"
@@ -64,10 +64,10 @@
       "reference": {
         "path": "round-3/concepts/02-ghost-tape-imprint.png",
         "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38",
-        "file": "prompts/references/round-3-02-ghost-tape-imprint.png"
+        "file": "generation/round-3/concepts/02-ghost-tape-imprint.png"
       },
       "original": {
-        "file": "concepts/02-ghost-tape-tidal-current.png",
+        "file": "generation/round-4/concepts/02-ghost-tape-tidal-current.png",
         "width": 1586,
         "height": 992,
         "sha256": "3a01c03b70419229f9db24be94438f511a6ae4be45bda775af170149cffd8122"
@@ -90,10 +90,10 @@
       "reference": {
         "path": "round-3/concepts/03-spool-riso-seal.png",
         "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620",
-        "file": "prompts/references/round-3-03-spool-riso-seal.png"
+        "file": "generation/round-3/concepts/03-spool-riso-seal.png"
       },
       "original": {
-        "file": "concepts/03-riso-spool-rainy-listening.png",
+        "file": "generation/round-6/concepts/03-riso-spool-rainy-listening.png",
         "width": 1586,
         "height": 992,
         "sha256": "228e0ac76636bd2e28313ca04a48d503650c92fe08f3dceec0ceddaa6a4cf94b"
@@ -113,10 +113,10 @@
       "reference": {
         "path": "round-3/concepts/04-midnight-bench-stencil.png",
         "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d",
-        "file": "prompts/references/round-3-04-midnight-bench-stencil.png"
+        "file": "generation/round-3/concepts/04-midnight-bench-stencil.png"
       },
       "original": {
-        "file": "concepts/36-midnight-tide-archive.png",
+        "file": "generation/round-7/concepts/36-midnight-tide-archive.png",
         "width": 1586,
         "height": 992,
         "sha256": "50f4e5609b5c69b56f7588a219c78c8ef78cddd00a6d07163e284ecdcd7a6995"
@@ -138,10 +138,10 @@
       "reference": {
         "path": "concepts/04-midnight-preservation.png",
         "sha256": "6f58b849c2ce1d87a7c5d7c5e8de2f225f96504a074b45913390d2198d879f9e",
-        "file": "prompts/references/round-1-04-midnight-preservation.png"
+        "file": "generation/concepts/04-midnight-preservation.png"
       },
       "original": {
-        "file": "concepts/04-midnight-bench-stencil.png",
+        "file": "generation/round-3/concepts/04-midnight-bench-stencil.png",
         "width": 1585,
         "height": 992,
         "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d"
@@ -163,10 +163,10 @@
       "reference": {
         "path": "concepts/05-spool-lunar-workshop.png",
         "sha256": "807911e01e714f2e88e925fb4b923f9c84650fe9b32573965c1577e0cf00eee8",
-        "file": "prompts/references/round-1-05-spool-lunar-workshop.png"
+        "file": "generation/concepts/05-spool-lunar-workshop.png"
       },
       "original": {
-        "file": "concepts/05-lunar-stitched-mark.png",
+        "file": "generation/round-3/concepts/05-lunar-stitched-mark.png",
         "width": 1585,
         "height": 992,
         "sha256": "e0e0953f3bcf3f0904b6163b56a4fa7f9c184fe007cff780b10a3d5c41d12153"
@@ -188,10 +188,10 @@
       "reference": {
         "path": "round-2/concepts/07-natural-moth.png",
         "sha256": "78beddeb3afa9ec38d961c8ae52e7b7225d75ee5a9405da06b4e57c0aa201e91",
-        "file": "prompts/references/round-2-07-natural-moth.png"
+        "file": "generation/round-2/concepts/07-natural-moth.png"
       },
       "original": {
-        "file": "concepts/06-moth-botanical-sigil.png",
+        "file": "generation/round-3/concepts/06-moth-botanical-sigil.png",
         "width": 1585,
         "height": 992,
         "sha256": "1f17298d436963ef6ed9d6512f62d3982f91becf281050b24fdcd1679bc288fc"
@@ -215,10 +215,10 @@
       "reference": {
         "path": "round-3/concepts/07-arkhiv-cel-insignia.png",
         "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2",
-        "file": "prompts/references/round-3-07-arkhiv-cel-insignia.png"
+        "file": "generation/round-3/concepts/07-arkhiv-cel-insignia.png"
       },
       "original": {
-        "file": "concepts/07-cel-arkhiv-last-train.png",
+        "file": "generation/round-4/concepts/07-cel-arkhiv-last-train.png",
         "width": 1586,
         "height": 992,
         "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50"
@@ -242,10 +242,10 @@
       "reference": {
         "path": "round-4/concepts/07-cel-arkhiv-last-train.png",
         "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50",
-        "file": "prompts/references/round-4-07-cel-arkhiv-last-train.png"
+        "file": "generation/round-4/concepts/07-cel-arkhiv-last-train.png"
       },
       "original": {
-        "file": "concepts/03-cel-arkhiv-harbor-crossing.png",
+        "file": "generation/round-5/concepts/03-cel-arkhiv-harbor-crossing.png",
         "width": 1586,
         "height": 992,
         "sha256": "1bc764c9a9e1fbe311d8354a28d8371dad3dedc071b6087749ae29c203e4662c"
@@ -271,10 +271,10 @@
       "reference": {
         "path": "round-3/concepts/08-common-room-sewn-signature.png",
         "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae",
-        "file": "prompts/references/round-3-08-common-room-sewn-signature.png"
+        "file": "generation/round-3/concepts/08-common-room-sewn-signature.png"
       },
       "original": {
-        "file": "concepts/08-watercolor-after-the-rain.png",
+        "file": "generation/round-4/concepts/08-watercolor-after-the-rain.png",
         "width": 1586,
         "height": 992,
         "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2"
@@ -299,10 +299,10 @@
       "reference": {
         "path": "round-4/concepts/08-watercolor-after-the-rain.png",
         "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2",
-        "file": "prompts/references/round-4-08-watercolor-after-the-rain.png"
+        "file": "generation/round-4/concepts/08-watercolor-after-the-rain.png"
       },
       "original": {
-        "file": "concepts/06-watercolor-winter-print-night.png",
+        "file": "generation/round-5/concepts/06-watercolor-winter-print-night.png",
         "width": 1586,
         "height": 992,
         "sha256": "7a9c686632a5a310e97fa54e63036d8dfce828fdd44415055964ce322fec3ffc"
@@ -327,10 +327,10 @@
       "reference": {
         "path": "round-2/concepts/14-subcult-os-noir.png",
         "sha256": "480dcc4330db41d640f524479c8938da0ff09c476dc7f88a95a41c9044c3580c",
-        "file": "prompts/references/round-2-14-subcult-os-noir.png"
+        "file": "generation/round-2/concepts/14-subcult-os-noir.png"
       },
       "original": {
-        "file": "concepts/09-noir-phosphor-monogram.png",
+        "file": "generation/round-3/concepts/09-noir-phosphor-monogram.png",
         "width": 1585,
         "height": 992,
         "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d"
@@ -350,10 +350,10 @@
       "reference": {
         "path": "round-3/concepts/09-noir-phosphor-monogram.png",
         "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d",
-        "file": "prompts/references/round-3-09-noir-phosphor-monogram.png"
+        "file": "generation/round-3/concepts/09-noir-phosphor-monogram.png"
       },
       "original": {
-        "file": "concepts/39-noir-platform-terminal.png",
+        "file": "generation/round-7/concepts/39-noir-platform-terminal.png",
         "width": 1586,
         "height": 992,
         "sha256": "81eea842c83dbdd219112153bd3458016ff531570359559595abb9141c87df5e"
@@ -378,10 +378,10 @@
       "reference": {
         "path": "round-4/concepts/10-cosmic-common-orbit.png",
         "sha256": "60d6a7148870877f996c63ef5f45d5f2342865aaa647240dc793662a07218a6c",
-        "file": "prompts/references/round-4-10-cosmic-common-orbit.png"
+        "file": "generation/round-4/concepts/10-cosmic-common-orbit.png"
       },
       "original": {
-        "file": "concepts/07-cosmic-orrery-ferry.png",
+        "file": "generation/round-5/concepts/07-cosmic-orrery-ferry.png",
         "width": 1586,
         "height": 992,
         "sha256": "9c4d3e1a6e29a40584e53053148c51bddc6a69533b8c50ad4193d26a7f0aa516"
@@ -406,10 +406,10 @@
       "reference": {
         "path": "round-3/concepts/10-galaxy-astrolabe-crest.png",
         "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda",
-        "file": "prompts/references/round-3-10-galaxy-astrolabe-crest.png"
+        "file": "generation/round-3/concepts/10-galaxy-astrolabe-crest.png"
       },
       "original": {
-        "file": "concepts/10-cosmic-desert-eclipse-station.png",
+        "file": "generation/round-6/concepts/10-cosmic-desert-eclipse-station.png",
         "width": 1586,
         "height": 992,
         "sha256": "1a24c25813864a751cf9cad5b61403df6a88d87605b85de4b8b6e12b99b97713"
@@ -429,10 +429,10 @@
       "reference": {
         "path": "round-3/concepts/11-prichal-flight-patch.png",
         "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42",
-        "file": "prompts/references/round-3-11-prichal-flight-patch.png"
+        "file": "generation/round-3/concepts/11-prichal-flight-patch.png"
       },
       "original": {
-        "file": "concepts/04-ova-window-shift.png",
+        "file": "generation/round-7/concepts/04-ova-window-shift.png",
         "width": 1586,
         "height": 992,
         "sha256": "8ff8ae91b1a643882352f813e6d3513cb83407be7c3cbf71f156915a29b1583d"
@@ -463,10 +463,10 @@
       "reference": {
         "path": "round-3/concepts/11-prichal-flight-patch.png",
         "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42",
-        "file": "prompts/references/round-3-11-prichal-flight-patch.png"
+        "file": "generation/round-3/concepts/11-prichal-flight-patch.png"
       },
       "original": {
-        "file": "concepts/02-ova-dockside-dawn.png",
+        "file": "generation/round-7/concepts/02-ova-dockside-dawn.png",
         "width": 1586,
         "height": 992,
         "sha256": "b1d55c26b6f41ca40ef2a91fba096bc3080fded81a37dfa17c55ded49d7f0eda"
@@ -486,10 +486,10 @@
       "reference": {
         "path": "round-3/concepts/12-undertow-neon-signature.png",
         "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1",
-        "file": "prompts/references/round-3-12-undertow-neon-signature.png"
+        "file": "generation/round-3/concepts/12-undertow-neon-signature.png"
       },
       "original": {
-        "file": "concepts/06-citypop-beach-broadcast.png",
+        "file": "generation/round-7/concepts/06-citypop-beach-broadcast.png",
         "width": 1586,
         "height": 992,
         "sha256": "0c5a02a0691f0ad1b81bd6c27feccb3944ba11ee9d9e8380e819706ad46286ac"
@@ -509,10 +509,10 @@
       "reference": {
         "path": "round-3/concepts/12-undertow-neon-signature.png",
         "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1",
-        "file": "prompts/references/round-3-12-undertow-neon-signature.png"
+        "file": "generation/round-3/concepts/12-undertow-neon-signature.png"
       },
       "original": {
-        "file": "concepts/08-citypop-first-light-balcony.png",
+        "file": "generation/round-7/concepts/08-citypop-first-light-balcony.png",
         "width": 1586,
         "height": 992,
         "sha256": "0dd2d1e6a022f21f9cd4156dc63764b71d4c82e3f38beebff4ee04268ffda850"
@@ -532,10 +532,10 @@
       "reference": {
         "path": "round-3/concepts/13-clpr-rooftop-tag.png",
         "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853",
-        "file": "prompts/references/round-3-13-clpr-rooftop-tag.png"
+        "file": "generation/round-3/concepts/13-clpr-rooftop-tag.png"
       },
       "original": {
-        "file": "concepts/11-y2k-last-connection.png",
+        "file": "generation/round-7/concepts/11-y2k-last-connection.png",
         "width": 1586,
         "height": 992,
         "sha256": "2ee88599747aba12d151e90612802e0a2631d51dab64c761f03b14ed78495eb2"
@@ -555,10 +555,10 @@
       "reference": {
         "path": "round-3/concepts/14-rekolekt-ink-colophon.png",
         "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748",
-        "file": "prompts/references/round-3-14-rekolekt-ink-colophon.png"
+        "file": "generation/round-3/concepts/14-rekolekt-ink-colophon.png"
       },
       "original": {
-        "file": "concepts/13-ink-listening-carriage.png",
+        "file": "generation/round-7/concepts/13-ink-listening-carriage.png",
         "width": 1586,
         "height": 992,
         "sha256": "d78e40320f33c3830b90db975d39f70941907c002565c1e200bc661832741d91"
@@ -578,10 +578,10 @@
       "reference": {
         "path": "round-3/concepts/15-riot-xerox-masthead.png",
         "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c",
-        "file": "prompts/references/round-3-15-riot-xerox-masthead.png"
+        "file": "generation/round-3/concepts/15-riot-xerox-masthead.png"
       },
       "original": {
-        "file": "concepts/18-punk-bookmobile-gig.png",
+        "file": "generation/round-7/concepts/18-punk-bookmobile-gig.png",
         "width": 1586,
         "height": 992,
         "sha256": "243f9c9b1016568719f332f55dbd760dbf1f0576554589f3884a6b93f28782f1"
@@ -601,10 +601,10 @@
       "reference": {
         "path": "round-3/concepts/16-spool-clay-broadcast.png",
         "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893",
-        "file": "prompts/references/round-3-16-spool-clay-broadcast.png"
+        "file": "generation/round-3/concepts/16-spool-clay-broadcast.png"
       },
       "original": {
-        "file": "concepts/21-broadcast-rooftop-transmitter.png",
+        "file": "generation/round-7/concepts/21-broadcast-rooftop-transmitter.png",
         "width": 1586,
         "height": 992,
         "sha256": "c57a218569409575b7b86f3048e6e69cfd6903a5333095c2a2d903235eb54010"
@@ -624,10 +624,10 @@
       "reference": {
         "path": "round-3/concepts/17-metronome-amp-badge.png",
         "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b",
-        "file": "prompts/references/round-3-17-metronome-amp-badge.png"
+        "file": "generation/round-3/concepts/17-metronome-amp-badge.png"
       },
       "original": {
-        "file": "concepts/26-gouache-window-practice.png",
+        "file": "generation/round-7/concepts/26-gouache-window-practice.png",
         "width": 1586,
         "height": 992,
         "sha256": "6fad32cff7d45369067ac0de2600a26e8c29cb55137722a60ea6f5fde62d2781"

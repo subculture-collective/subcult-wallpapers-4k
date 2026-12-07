@@ -1,0 +1,1365 @@
+{
+  "updatedAt": "2026-11-05T21:14:43.976027+00:00",
+  "countingRule": "Distinct scene/composition concepts using the final logo revision. Earlier logo versions and discarded attempts are not additional designs.",
+  "targetPerStyle": 5,
+  "totalDistinctDesigns": 85,
+  "styles": [
+    {
+      "id": "01-acid-club-mark",
+      "title": "Acid \u00b7 Club Pressing",
+      "style": "Minimal acid / club print",
+      "source": "concepts/01-acid-without-labels.png",
+      "logo": "Warped club-label SC cutout",
+      "details": "Preserve the large tilted luminous green square right of center and near-black plum negative space. Replace the basic sans SC and underscore inside the square with a bespoke black interlocking SC symbol: compressed, heavy, optically warped early-1990s club-label letterforms, little cuts and an ingenious shared curve; bold readable S and C, no extra badge. Give its edges subtle silkscreen ink spread, matched to the square. Keep the square a flat print plane, not a 3D object. Place tiny condensed black \"subcult.tv\" along its lower inner edge, safely inset. The mark itself is the graphic artwork; keep the remaining desktop quiet.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/01-acid-club-mark.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the large tilted luminous green square right of center and near-black plum negative space. Replace the basic sans SC and underscore inside the square with a bespoke black interlocking SC symbol: compressed, heavy, optically warped early-1990s club-label letterforms, little cuts and an ingenious shared curve; bold readable S and C, no extra badge. Give its edges subtle silkscreen ink spread, matched to the square. Keep the square a flat print plane, not a 3D object. Place tiny condensed black \"subcult.tv\" along its lower inner edge, safely inset. The mark itself is the graphic artwork; keep the remaining desktop quiet.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-dd8497dc-6374-488f-a2c6-fff09fb3318c.png",
+      "file": "concepts/01-acid-club-mark.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42",
+      "referenceSha256": "f227236ee5324a12ca5c61aea8fc33621888870dea883152583f993f3e6b985d",
+      "rootId": "01-acid-club-mark",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "01-acid-club-mark",
+          "title": "Acid \u00b7 Club Pressing",
+          "file": "concepts/01-acid-club-mark.png"
+        },
+        {
+          "round": "round-4",
+          "id": "01-acid-negative-space",
+          "title": "Acid \u00b7 Negative Space Transmission",
+          "file": "concepts/01-acid-negative-space.png"
+        },
+        {
+          "round": "round-6",
+          "id": "01-acid-cut-signal",
+          "title": "Acid \u00b7 Cut Signal",
+          "file": "concepts/01-acid-cut-signal.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "01-acid-club-mark",
+          "title": "Acid \u00b7 Club Pressing",
+          "file": "round-3/concepts/01-acid-club-mark.png",
+          "sha256": "f75164331d48ce4285e7f619b0b3e783a9b228f5f086e1c7f1cf929fa5ab5b42"
+        },
+        {
+          "round": "round-4",
+          "id": "01-acid-negative-space",
+          "title": "Acid \u00b7 Negative Space Transmission",
+          "file": "round-4/concepts/01-acid-negative-space.png",
+          "sha256": "daa33fb06b65990a456b75c87e5d9d8a1a615f1491d202f60d6d8f0046eb4ae2"
+        },
+        {
+          "round": "round-6",
+          "id": "01-acid-cut-signal",
+          "title": "Acid \u00b7 Cut Signal",
+          "file": "round-6/concepts/01-acid-cut-signal.png",
+          "sha256": "7d5f32ba7ad845fe2597a37425668177672670e11d9f5eb4901be5216127f93e"
+        },
+        {
+          "id": "29-acid-offset-echo",
+          "title": "Acid \u00b7 Offset Echo",
+          "round": "round-7",
+          "file": "round-7/concepts/29-acid-offset-echo.png",
+          "sha256": "40088aad5a8c220559f2f86fa4852c2911cc8d664fbe32b52652f62adb827969"
+        },
+        {
+          "id": "30-acid-hinge-cut",
+          "title": "Acid \u00b7 Hinge Cut",
+          "round": "round-7",
+          "file": "round-7/concepts/30-acid-hinge-cut.png",
+          "sha256": "45814d8cb4fb2d60e512cc87d7be6d5fda9cafa999e9d73a29c19c601fb96d12"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "02-ghost-tape-imprint",
+      "title": "Ghost Tape \u00b7 Magnetic Imprint",
+      "style": "VHS / translucent tape abstraction",
+      "source": "concepts/02-ghost-tape.png",
+      "logo": "Translucent magnetic-tape SC ribbon",
+      "details": "Keep the ghostly twin tape loops and crossing translucent ribbons exactly as the main visual. In the quiet lower-left region create a small, ingenious SC monogram from the same semitransparent curled magnetic-tape ribbon, like a barely visible lost record-label seal. It should occupy about 8% of image width, be made of lilac magnetic particles and align with the grain and tape ghosting in this artwork. Under it put tiny warm-lilac \"subcult.tv\" with imperfect rubbed ink, low contrast, no solid-color disk, no white sticker. This is an abstract print, so the small seal belongs to the print texture. Preserve the large quiet dark areas.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/02-ghost-tape-imprint.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the ghostly twin tape loops and crossing translucent ribbons exactly as the main visual. In the quiet lower-left region create a small, ingenious SC monogram from the same semitransparent curled magnetic-tape ribbon, like a barely visible lost record-label seal. It should occupy about 8% of image width, be made of lilac magnetic particles and align with the grain and tape ghosting in this artwork. Under it put tiny warm-lilac \"subcult.tv\" with imperfect rubbed ink, low contrast, no solid-color disk, no white sticker. This is an abstract print, so the small seal belongs to the print texture. Preserve the large quiet dark areas.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-9ca28cf8-8013-4011-9432-c1bc67e89d82.png",
+      "file": "concepts/02-ghost-tape-imprint.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38",
+      "referenceSha256": "40489d39f36a48039c440e59818d68e77497243ea70f2d232a3bdd320b26e38f",
+      "rootId": "02-ghost-tape-imprint",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "02-ghost-tape-imprint",
+          "title": "Ghost Tape \u00b7 Magnetic Imprint",
+          "file": "concepts/02-ghost-tape-imprint.png"
+        },
+        {
+          "round": "round-4",
+          "id": "02-ghost-tape-tidal-current",
+          "title": "Ghost Tape \u00b7 Tidal Current",
+          "file": "concepts/02-ghost-tape-tidal-current.png"
+        },
+        {
+          "round": "round-6",
+          "id": "02-ghost-tape-interference-knot",
+          "title": "Ghost Tape \u00b7 Interference Knot",
+          "file": "concepts/02-ghost-tape-interference-knot.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "02-ghost-tape-imprint",
+          "title": "Ghost Tape \u00b7 Magnetic Imprint",
+          "file": "round-3/concepts/02-ghost-tape-imprint.png",
+          "sha256": "071a5f6dd68e2049a8f9ff95e6837714a1525bd87683440c741773fdf06efe38"
+        },
+        {
+          "round": "round-4",
+          "id": "02-ghost-tape-tidal-current",
+          "title": "Ghost Tape \u00b7 Tidal Current",
+          "file": "round-4/concepts/02-ghost-tape-tidal-current.png",
+          "sha256": "3a01c03b70419229f9db24be94438f511a6ae4be45bda775af170149cffd8122"
+        },
+        {
+          "round": "round-6",
+          "id": "02-ghost-tape-interference-knot",
+          "title": "Ghost Tape \u00b7 Interference Knot",
+          "file": "round-6/concepts/02-ghost-tape-interference-knot.png",
+          "sha256": "bc5b00488c74c8a06692632d5bd2f508481635a660c9a791db468e175446fb76"
+        },
+        {
+          "id": "31-ghost-catenary-bridge",
+          "title": "Ghost Tape \u00b7 Catenary Bridge",
+          "round": "round-7",
+          "file": "round-7/concepts/31-ghost-catenary-bridge.png",
+          "sha256": "f4b110ad6f55ef031edf202332707704483b1c9b29fe1ba41617e855bfde3661"
+        },
+        {
+          "id": "32-ghost-memory-halo",
+          "title": "Ghost Tape \u00b7 Memory Halo",
+          "round": "round-7",
+          "file": "round-7/concepts/32-ghost-memory-halo.png",
+          "sha256": "f7286f278228cbf6a870a9dc6fb5ee4e305cee34d96b303cf0c57ff16bc17091"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "03-spool-riso-seal",
+      "title": "Spool \u00b7 Hand-Pulled Seal",
+      "style": "Risograph / record-label print",
+      "source": "concepts/03-spool-risograph.png",
+      "logo": "Carved two-ink SC printer\u2019s seal",
+      "details": "Preserve Spool seated on the tape stack, the delicate tape repair, green lamp, purple background and dry coarse halftone. Add one compact carved SC printer's seal in the quiet lower-left, well inset. Invent an irregular hand-cut interlocking SC linocut, a roughly square shape without a surrounding filled container, made of the same dusty lilac ink with just a sliver of misregistered acid green. Broken inky edges and visible coarse riso dots, matching exactly the existing print; small enough to feel like an underground label's chop, not a title. Tiny imperfect \"subcult.tv\" in cream rubber-stamp lettering beneath. Keep everything else intact.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/03-spool-riso-seal.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve Spool seated on the tape stack, the delicate tape repair, green lamp, purple background and dry coarse halftone. Add one compact carved SC printer's seal in the quiet lower-left, well inset. Invent an irregular hand-cut interlocking SC linocut, a roughly square shape without a surrounding filled container, made of the same dusty lilac ink with just a sliver of misregistered acid green. Broken inky edges and visible coarse riso dots, matching exactly the existing print; small enough to feel like an underground label's chop, not a title. Tiny imperfect \"subcult.tv\" in cream rubber-stamp lettering beneath. Keep everything else intact.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-23405a2e-3569-45ab-92dc-41d922a49996.png",
+      "file": "concepts/03-spool-riso-seal.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620",
+      "referenceSha256": "de9eecae7e3673d3dd1d65abea4250e32cf7e9bcc531b0fa2d93a24de6227af4",
+      "rootId": "03-spool-riso-seal",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "03-spool-riso-seal",
+          "title": "Spool \u00b7 Hand-Pulled Seal",
+          "file": "concepts/03-spool-riso-seal.png"
+        },
+        {
+          "round": "round-4",
+          "id": "03-riso-spool-night-dispatch",
+          "title": "Spool \u00b7 Night Dispatch",
+          "file": "concepts/03-riso-spool-night-dispatch.png"
+        },
+        {
+          "round": "round-6",
+          "id": "03-riso-spool-rainy-listening",
+          "title": "Spool \u00b7 Rainy Listening Bench",
+          "file": "concepts/03-riso-spool-rainy-listening.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "03-spool-riso-seal",
+          "title": "Spool \u00b7 Hand-Pulled Seal",
+          "file": "round-3/concepts/03-spool-riso-seal.png",
+          "sha256": "3c25d2a958edb33514ae5526d58b800c9e8972aaca6e79d0fda28284c7a45620"
+        },
+        {
+          "round": "round-4",
+          "id": "03-riso-spool-night-dispatch",
+          "title": "Spool \u00b7 Night Dispatch",
+          "file": "round-4/concepts/03-riso-spool-night-dispatch.png",
+          "sha256": "71914c23dcda60bae2c99873ced3acb75f924b6edc73bf222c2266515b6ab7c6"
+        },
+        {
+          "round": "round-6",
+          "id": "03-riso-spool-rainy-listening",
+          "title": "Spool \u00b7 Rainy Listening Bench",
+          "file": "round-6/concepts/03-riso-spool-rainy-listening.png",
+          "sha256": "228e0ac76636bd2e28313ca04a48d503650c92fe08f3dceec0ceddaa6a4cf94b"
+        },
+        {
+          "id": "33-riso-bicycle-dispatch",
+          "title": "Spool \u00b7 Bicycle Dispatch",
+          "round": "round-7",
+          "file": "round-7/concepts/33-riso-bicycle-dispatch.png",
+          "sha256": "c18385e6781edeb5a1fca3096434ade0cac348192932a537d4fb76942b86a49e"
+        },
+        {
+          "id": "34-riso-tape-exchange",
+          "title": "Spool \u00b7 Tape Exchange",
+          "round": "round-7",
+          "file": "round-7/concepts/34-riso-tape-exchange.png",
+          "sha256": "b0929258dd6e176c823f16529f5720dfa46a5aa31d24ed69a8415a33bf16112e"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "04-midnight-bench-stencil",
+      "title": "Midnight Preservation \u00b7 Workshop Stencil",
+      "style": "Painted archive / cel Spool",
+      "source": "concepts/04-midnight-preservation.png",
+      "logo": "Weathered repair-cooperative SC stencil",
+      "details": "Keep the vast midnight archive aisle, window, shelves, tiny purple Spool and warmly lit repair bench. Integrate a compact original SC repair-cooperative stencil physically onto the front of the green metal drawer directly beneath the bench at right. Invent angular connected S and C forms with a couple of functional stencil bridges, cream paint weathered at the edges, rendered in exactly the same painted anime perspective and lamp light as the drawer. Tiny \"subcult.tv\" painted beneath, if legible at this scale. Do not add anything to the empty floor or the corners of the image. The owner should discover the logo as a detail on the workshop furniture. Preserve all character and scene details.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/04-midnight-bench-stencil.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the vast midnight archive aisle, window, shelves, tiny purple Spool and warmly lit repair bench. Integrate a compact original SC repair-cooperative stencil physically onto the front of the green metal drawer directly beneath the bench at right. Invent angular connected S and C forms with a couple of functional stencil bridges, cream paint weathered at the edges, rendered in exactly the same painted anime perspective and lamp light as the drawer. Tiny \"subcult.tv\" painted beneath, if legible at this scale. Do not add anything to the empty floor or the corners of the image. The owner should discover the logo as a detail on the workshop furniture. Preserve all character and scene details.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-218d0d94-880c-4258-9712-b363c9c64146.png",
+      "file": "concepts/04-midnight-bench-stencil.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d",
+      "referenceSha256": "6f58b849c2ce1d87a7c5d7c5e8de2f225f96504a074b45913390d2198d879f9e",
+      "rootId": "04-midnight-bench-stencil",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "04-midnight-bench-stencil",
+          "title": "Midnight Preservation \u00b7 Workshop Stencil",
+          "file": "concepts/04-midnight-bench-stencil.png"
+        },
+        {
+          "round": "round-4",
+          "id": "04-midnight-archive-lift",
+          "title": "Midnight Preservation \u00b7 The Archive Lift",
+          "file": "concepts/04-midnight-archive-lift.png"
+        },
+        {
+          "round": "round-6",
+          "id": "04-midnight-after-hours-return",
+          "title": "Midnight Preservation \u00b7 After-Hours Return",
+          "file": "concepts/04-midnight-after-hours-return.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "04-midnight-bench-stencil",
+          "title": "Midnight Preservation \u00b7 Workshop Stencil",
+          "file": "round-3/concepts/04-midnight-bench-stencil.png",
+          "sha256": "787b2dd1da643afbbbcabd3ccd26f1ac91a04e8a04f1978c5ab29839c440997d"
+        },
+        {
+          "round": "round-4",
+          "id": "04-midnight-archive-lift",
+          "title": "Midnight Preservation \u00b7 The Archive Lift",
+          "file": "round-4/concepts/04-midnight-archive-lift.png",
+          "sha256": "a7975e7b74285af1528bd8d93c505b2968444b8fb4655b9958035330701800ed"
+        },
+        {
+          "round": "round-6",
+          "id": "04-midnight-after-hours-return",
+          "title": "Midnight Preservation \u00b7 After-Hours Return",
+          "file": "round-6/concepts/04-midnight-after-hours-return.png",
+          "sha256": "d43bca4aac4fddfec43238daf057e1c533e77df468925cdab52cf76efc3a3e8b"
+        },
+        {
+          "id": "35-midnight-projection-booth",
+          "title": "Midnight Preservation \u00b7 Projection Booth",
+          "round": "round-7",
+          "file": "round-7/concepts/35-midnight-projection-booth.png",
+          "sha256": "5fe431d4891eb6fe0657291e7de4156399a3b395770fedfbbc5f0b59ee2501fe"
+        },
+        {
+          "id": "36-midnight-tide-archive",
+          "title": "Midnight Preservation \u00b7 Tide Archive",
+          "round": "round-7",
+          "file": "round-7/concepts/36-midnight-tide-archive.png",
+          "sha256": "50f4e5609b5c69b56f7588a219c78c8ef78cddd00a6d07163e284ecdcd7a6995"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "05-lunar-stitched-mark",
+      "title": "Lunar Workshop \u00b7 Sewn by Spool",
+      "style": "Stop-motion / handmade miniature",
+      "source": "concepts/05-spool-lunar-workshop.png",
+      "logo": "Yarn-stitched SC felt emblem",
+      "details": "Preserve the practical miniature, tactile clay/resin Spool, moon crescent, repair bench, felt lamp, tiny plants and camera depth. The little felt cloth draped over the FRONT of Spool's workbench already has a stitched edge. Turn that cloth into the SUBCULT brand presence by stitching a clever interlocking SC with acid-green thread into its plum felt face. The letters are visibly made from individual chunky yarn stitches and form one bespoke playful monogram, slightly uneven and hand-sewn, lit by the same lamp and bent with the cloth. Add very small stitched \"subcult.tv\" along the bottom only if it fits. No flat decals, no corner logos, no extra signs or objects. Keep the character, hands, tools, feet, bench and background unchanged.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/05-lunar-stitched-mark.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the practical miniature, tactile clay/resin Spool, moon crescent, repair bench, felt lamp, tiny plants and camera depth. The little felt cloth draped over the FRONT of Spool's workbench already has a stitched edge. Turn that cloth into the SUBCULT brand presence by stitching a clever interlocking SC with acid-green thread into its plum felt face. The letters are visibly made from individual chunky yarn stitches and form one bespoke playful monogram, slightly uneven and hand-sewn, lit by the same lamp and bent with the cloth. Add very small stitched \"subcult.tv\" along the bottom only if it fits. No flat decals, no corner logos, no extra signs or objects. Keep the character, hands, tools, feet, bench and background unchanged.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-d1b74265-c667-4acf-9fe7-58b55b39698f.png",
+      "file": "concepts/05-lunar-stitched-mark.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "e0e0953f3bcf3f0904b6163b56a4fa7f9c184fe007cff780b10a3d5c41d12153",
+      "referenceSha256": "807911e01e714f2e88e925fb4b923f9c84650fe9b32573965c1577e0cf00eee8",
+      "rootId": "05-lunar-stitched-mark",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "05-lunar-stitched-mark",
+          "title": "Lunar Workshop \u00b7 Sewn by Spool",
+          "file": "concepts/05-lunar-stitched-mark.png"
+        },
+        {
+          "round": "round-4",
+          "id": "05-miniature-lunar-greenhouse",
+          "title": "Spool \u00b7 Lunar Greenhouse",
+          "file": "concepts/05-miniature-lunar-greenhouse.png"
+        },
+        {
+          "round": "round-5",
+          "id": "01-lunar-seed-library",
+          "title": "Spool \u00b7 The Seed Library",
+          "file": "concepts/01-lunar-seed-library.png"
+        },
+        {
+          "round": "round-5",
+          "id": "02-lunar-crater-listening",
+          "title": "Spool \u00b7 Crater Listening Post",
+          "file": "concepts/02-lunar-crater-listening.png"
+        },
+        {
+          "round": "round-6",
+          "id": "05-miniature-moonlight-laundry",
+          "title": "Spool \u00b7 Moonlight Laundry",
+          "file": "concepts/05-miniature-moonlight-laundry.png"
+        }
+      ],
+      "needed": 0,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "05-lunar-stitched-mark",
+          "title": "Lunar Workshop \u00b7 Sewn by Spool",
+          "file": "round-3/concepts/05-lunar-stitched-mark.png",
+          "sha256": "e0e0953f3bcf3f0904b6163b56a4fa7f9c184fe007cff780b10a3d5c41d12153"
+        },
+        {
+          "round": "round-4",
+          "id": "05-miniature-lunar-greenhouse",
+          "title": "Spool \u00b7 Lunar Greenhouse",
+          "file": "round-4/concepts/05-miniature-lunar-greenhouse.png",
+          "sha256": "a40b010d3682b096736d8bc7851530d138c5f6483c98a365e1940204903d9d53"
+        },
+        {
+          "round": "round-5",
+          "id": "01-lunar-seed-library",
+          "title": "Spool \u00b7 The Seed Library",
+          "file": "round-5/concepts/01-lunar-seed-library.png",
+          "sha256": "8913e6bae75df9a9e43fa3a15c62787637261c77dfa53dac8f499b3f788289c3"
+        },
+        {
+          "round": "round-5",
+          "id": "02-lunar-crater-listening",
+          "title": "Spool \u00b7 Crater Listening Post",
+          "file": "round-5/concepts/02-lunar-crater-listening.png",
+          "sha256": "13ad91556e33ebfdc7cf4a5746f78d1384a3bab8c1eda04038a7e37cbeacee51"
+        },
+        {
+          "round": "round-6",
+          "id": "05-miniature-moonlight-laundry",
+          "title": "Spool \u00b7 Moonlight Laundry",
+          "file": "round-6/concepts/05-miniature-moonlight-laundry.png",
+          "sha256": "300fb5890829c439f6e40e2b96c1c0c1b6abf044132fc4900e1bcf126c588f20"
+        }
+      ],
+      "beforeCount": 5
+    },
+    {
+      "id": "06-moth-botanical-sigil",
+      "title": "Natural Moth \u00b7 Botanical Imprint",
+      "style": "Engraved botanical / scratchboard",
+      "source": "round-2/concepts/07-natural-moth.png",
+      "logo": "Engraved root-and-fern SC monogram",
+      "details": "Keep the entirely natural moth, organic eyespots and feathered antennae, floating botanical island, sparse glowing plants and small moon. Remove the purple circular logo and its URL from lower-left and restore the dark plum paper there. Replace them in that same quiet region with a much subtler engraved botanical SC monogram. Design graceful readable S and C from curling fern stems and fine root filigree, with the same silvery-lilac scratchboard hatch marks as the moth. Not a circle or seal. A few very muted green tips connect it to the flora. About 7% of frame width, surrounded by dark paper, with tiny hand-engraved italic \"subcult.tv\" below. This should look like the illustrator's own botanical colophon, not a sticker. No mechanical parts anywhere on the moth.",
+      "projects": [
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/06-moth-botanical-sigil.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the entirely natural moth, organic eyespots and feathered antennae, floating botanical island, sparse glowing plants and small moon. Remove the purple circular logo and its URL from lower-left and restore the dark plum paper there. Replace them in that same quiet region with a much subtler engraved botanical SC monogram. Design graceful readable S and C from curling fern stems and fine root filigree, with the same silvery-lilac scratchboard hatch marks as the moth. Not a circle or seal. A few very muted green tips connect it to the flora. About 7% of frame width, surrounded by dark paper, with tiny hand-engraved italic \"subcult.tv\" below. This should look like the illustrator's own botanical colophon, not a sticker. No mechanical parts anywhere on the moth.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-401d0146-cb38-4942-8690-fe8f7a4abcf1.png",
+      "file": "concepts/06-moth-botanical-sigil.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "1f17298d436963ef6ed9d6512f62d3982f91becf281050b24fdcd1679bc288fc",
+      "referenceSha256": "78beddeb3afa9ec38d961c8ae52e7b7225d75ee5a9405da06b4e57c0aa201e91",
+      "rootId": "06-moth-botanical-sigil",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "06-moth-botanical-sigil",
+          "title": "Natural Moth \u00b7 Botanical Imprint",
+          "file": "concepts/06-moth-botanical-sigil.png"
+        },
+        {
+          "round": "round-4",
+          "id": "06-botanical-night-pollinator",
+          "title": "Natural Moth \u00b7 Night Pollinator",
+          "file": "concepts/06-botanical-night-pollinator.png"
+        },
+        {
+          "round": "round-6",
+          "id": "06-botanical-fern-gate",
+          "title": "Natural Moth \u00b7 The Fern Gate",
+          "file": "concepts/06-botanical-fern-gate.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "06-moth-botanical-sigil",
+          "title": "Natural Moth \u00b7 Botanical Imprint",
+          "file": "round-3/concepts/06-moth-botanical-sigil.png",
+          "sha256": "1f17298d436963ef6ed9d6512f62d3982f91becf281050b24fdcd1679bc288fc"
+        },
+        {
+          "round": "round-4",
+          "id": "06-botanical-night-pollinator",
+          "title": "Natural Moth \u00b7 Night Pollinator",
+          "file": "round-4/concepts/06-botanical-night-pollinator.png",
+          "sha256": "9ea294a64cde8a43f7d83a073b74a8cf23ce8b58b4ce018c4da5229a3c99217a"
+        },
+        {
+          "round": "round-6",
+          "id": "06-botanical-fern-gate",
+          "title": "Natural Moth \u00b7 The Fern Gate",
+          "file": "round-6/concepts/06-botanical-fern-gate.png",
+          "sha256": "4363edb754e7bd0fb146c7d368a1d3a121c938fc635f5c1489c5699c19716a2c"
+        },
+        {
+          "id": "37-botanical-dew-mirror",
+          "title": "Natural Moth \u00b7 Dew Mirror",
+          "round": "round-7",
+          "file": "round-7/concepts/37-botanical-dew-mirror.png",
+          "sha256": "5c93c1e4e268fe771f23d523e99e2d4e430e8037479e02a6dced607f8536a23f"
+        },
+        {
+          "id": "38-botanical-silk-chamber",
+          "title": "Natural Moth \u00b7 Silk Chamber",
+          "round": "round-7",
+          "file": "round-7/concepts/38-botanical-silk-chamber.png",
+          "sha256": "3ecb8a7990b866d8f0f9d078e7f94c6b7c73b535019628fa17f01dc4f71cae50"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "07-arkhiv-cel-insignia",
+      "title": "Arkhiv \u00b7 Cel Insignia",
+      "style": "1990s cel anime",
+      "source": "round-2/concepts/08-arkhiv-cel-archive.png",
+      "logo": "Hand-inked SC archive unit patch",
+      "details": "Preserve Chora's face, black hair, olive work jacket, archive box, the Arkhiv stacked-pages print, the ARKHIV wall sign, LINEAGE cassette and the dark shelving. Remove the floating purple logo / white URL lockup at bottom-left and continue the painted archive floor behind it. Add a small original SC archive-unit insignia as an embroidered cloth patch on Chora's upper sleeve: angular interlocking cream S and C with one muted red diagonal accent, shaped like a smart late-1980s animation studio or utility crew badge, without a surrounding circle. Match the inked cel contours, limited paint, perspective and shadows of her jacket. Keep it a jacket detail, not a bright flat digital insert. If using \"subcult.tv\", put it only as small faded print on a flap of the cardboard archive box, leaving the main Arkhiv logo intact. No additional corner signature.",
+      "projects": [
+        "Arkhiv",
+        "Lineage",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/07-arkhiv-cel-insignia.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve Chora's face, black hair, olive work jacket, archive box, the Arkhiv stacked-pages print, the ARKHIV wall sign, LINEAGE cassette and the dark shelving. Remove the floating purple logo / white URL lockup at bottom-left and continue the painted archive floor behind it. Add a small original SC archive-unit insignia as an embroidered cloth patch on Chora's upper sleeve: angular interlocking cream S and C with one muted red diagonal accent, shaped like a smart late-1980s animation studio or utility crew badge, without a surrounding circle. Match the inked cel contours, limited paint, perspective and shadows of her jacket. Keep it a jacket detail, not a bright flat digital insert. If using \"subcult.tv\", put it only as small faded print on a flap of the cardboard archive box, leaving the main Arkhiv logo intact. No additional corner signature.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-0fd4bc6b-44ec-44be-bb55-206c71ba5617.png",
+      "file": "concepts/07-arkhiv-cel-insignia.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2",
+      "referenceSha256": "48e8321e20707fe2eaeed673a44b5f3d145dd5695e16bc2ca6118a11fe05d8eb",
+      "rootId": "07-arkhiv-cel-insignia",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "07-arkhiv-cel-insignia",
+          "title": "Arkhiv \u00b7 Cel Insignia",
+          "file": "concepts/07-arkhiv-cel-insignia.png"
+        },
+        {
+          "round": "round-4",
+          "id": "07-cel-arkhiv-last-train",
+          "title": "Arkhiv \u00b7 Last Archive Train",
+          "file": "concepts/07-cel-arkhiv-last-train.png"
+        },
+        {
+          "round": "round-5",
+          "id": "03-cel-arkhiv-harbor-crossing",
+          "title": "Arkhiv \u00b7 Harbor Crossing",
+          "file": "concepts/03-cel-arkhiv-harbor-crossing.png"
+        },
+        {
+          "round": "round-5",
+          "id": "04-cel-lineage-last-screening",
+          "title": "Lineage \u00b7 The Last Screening",
+          "file": "concepts/04-cel-lineage-last-screening.png"
+        },
+        {
+          "round": "round-6",
+          "id": "07-cel-arkhiv-rooftop-drying",
+          "title": "Arkhiv \u00b7 Rooftop Drying Lines",
+          "file": "concepts/07-cel-arkhiv-rooftop-drying.png"
+        }
+      ],
+      "needed": 0,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "07-arkhiv-cel-insignia",
+          "title": "Arkhiv \u00b7 Cel Insignia",
+          "file": "round-3/concepts/07-arkhiv-cel-insignia.png",
+          "sha256": "a23fcac3beaf31f840b1c880590d91073afdd810d3a2b60511eb753d84318af2"
+        },
+        {
+          "round": "round-4",
+          "id": "07-cel-arkhiv-last-train",
+          "title": "Arkhiv \u00b7 Last Archive Train",
+          "file": "round-4/concepts/07-cel-arkhiv-last-train.png",
+          "sha256": "8930cc6cf8a40c2dab91f2eff9efc4f7e31be7bafb318d93bb6f6dec15dafb50"
+        },
+        {
+          "round": "round-5",
+          "id": "03-cel-arkhiv-harbor-crossing",
+          "title": "Arkhiv \u00b7 Harbor Crossing",
+          "file": "round-5/concepts/03-cel-arkhiv-harbor-crossing.png",
+          "sha256": "1bc764c9a9e1fbe311d8354a28d8371dad3dedc071b6087749ae29c203e4662c"
+        },
+        {
+          "round": "round-5",
+          "id": "04-cel-lineage-last-screening",
+          "title": "Lineage \u00b7 The Last Screening",
+          "file": "round-5/concepts/04-cel-lineage-last-screening.png",
+          "sha256": "d364e22472b82b13bd635c99d5e5d6e2174d32cd7a9b671d5fba07f0e2328642"
+        },
+        {
+          "round": "round-6",
+          "id": "07-cel-arkhiv-rooftop-drying",
+          "title": "Arkhiv \u00b7 Rooftop Drying Lines",
+          "file": "round-6/concepts/07-cel-arkhiv-rooftop-drying.png",
+          "sha256": "72ec9abc0c32ba2d7864edc1c4248fafb7f465815a87325dc6edb452fc15cb66"
+        }
+      ],
+      "beforeCount": 5
+    },
+    {
+      "id": "08-common-room-sewn-signature",
+      "title": "Patchwork \u00b7 Made Together",
+      "style": "Watercolor slice of life",
+      "source": "round-2/concepts/11-patchwork-watercolor.png",
+      "logo": "Block-printed SC on linen",
+      "details": "Preserve the warm watercolor community workshop, all three adult women, sewing and printing actions, existing Patchwork P patches, Kork board icon, COMMONS zines and THE COMMON HOUSE sign. Remove the saturated purple corner badge and crisp URL, replacing that corner with the same soft cream watercolor paper and table wash. Put the new SUBCULT identity on the small linen cloth draped over the front of the table near the lower center: a handmade interlocking SC block print in muted terracotta, with a small asymmetrical olive leaf worked into the counterform and tiny hand-lettered \"subcult.tv\" beneath. Match watercolor bleeding, visible paper grain, fabric folds and dappled light; no digitally sharp edges. The emblem should feel designed by the people in this room. Keep the Patchwork P identities exactly where they already are.",
+      "projects": [
+        "Patchwork",
+        "Kork",
+        "Commons",
+        "The Common House",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/08-common-room-sewn-signature.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the warm watercolor community workshop, all three adult women, sewing and printing actions, existing Patchwork P patches, Kork board icon, COMMONS zines and THE COMMON HOUSE sign. Remove the saturated purple corner badge and crisp URL, replacing that corner with the same soft cream watercolor paper and table wash. Put the new SUBCULT identity on the small linen cloth draped over the front of the table near the lower center: a handmade interlocking SC block print in muted terracotta, with a small asymmetrical olive leaf worked into the counterform and tiny hand-lettered \"subcult.tv\" beneath. Match watercolor bleeding, visible paper grain, fabric folds and dappled light; no digitally sharp edges. The emblem should feel designed by the people in this room. Keep the Patchwork P identities exactly where they already are.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-a9f01740-af99-4c93-b267-2d2dc146eba7.png",
+      "file": "concepts/08-common-room-sewn-signature.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae",
+      "referenceSha256": "ea541886303913ddb85642791c4a2c64917166aa81805fc87d35a0f769460e45",
+      "rootId": "08-common-room-sewn-signature",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "08-common-room-sewn-signature",
+          "title": "Patchwork \u00b7 Made Together",
+          "file": "concepts/08-common-room-sewn-signature.png"
+        },
+        {
+          "round": "round-4",
+          "id": "08-watercolor-after-the-rain",
+          "title": "The Common House \u00b7 After the Rain",
+          "file": "concepts/08-watercolor-after-the-rain.png"
+        },
+        {
+          "round": "round-5",
+          "id": "05-watercolor-rain-garden-repair",
+          "title": "The Common House \u00b7 Rain Garden Repair",
+          "file": "concepts/05-watercolor-rain-garden-repair.png"
+        },
+        {
+          "round": "round-5",
+          "id": "06-watercolor-winter-print-night",
+          "title": "The Common House \u00b7 Winter Print Night",
+          "file": "concepts/06-watercolor-winter-print-night.png"
+        },
+        {
+          "round": "round-6",
+          "id": "08-watercolor-common-house-seed-swap",
+          "title": "The Common House \u00b7 Seed Swap",
+          "file": "concepts/08-watercolor-common-house-seed-swap.png"
+        }
+      ],
+      "needed": 0,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "08-common-room-sewn-signature",
+          "title": "Patchwork \u00b7 Made Together",
+          "file": "round-3/concepts/08-common-room-sewn-signature.png",
+          "sha256": "7fd2e4536028d7cd5f58919dc94b55ac49e2208206227e1f4380465b90d2deae"
+        },
+        {
+          "round": "round-4",
+          "id": "08-watercolor-after-the-rain",
+          "title": "The Common House \u00b7 After the Rain",
+          "file": "round-4/concepts/08-watercolor-after-the-rain.png",
+          "sha256": "3a26b5ff892c63e21f07211a6ca6065187908480b1b1faaf653a6b2276ec0ba2"
+        },
+        {
+          "round": "round-5",
+          "id": "05-watercolor-rain-garden-repair",
+          "title": "The Common House \u00b7 Rain Garden Repair",
+          "file": "round-5/concepts/05-watercolor-rain-garden-repair.png",
+          "sha256": "78974e07c10090b8f3f9282628428b5a70156e6a761da70d0920cf07c4966a8c"
+        },
+        {
+          "round": "round-5",
+          "id": "06-watercolor-winter-print-night",
+          "title": "The Common House \u00b7 Winter Print Night",
+          "file": "round-5/concepts/06-watercolor-winter-print-night.png",
+          "sha256": "7a9c686632a5a310e97fa54e63036d8dfce828fdd44415055964ce322fec3ffc"
+        },
+        {
+          "round": "round-6",
+          "id": "08-watercolor-common-house-seed-swap",
+          "title": "The Common House \u00b7 Seed Swap",
+          "file": "round-6/concepts/08-watercolor-common-house-seed-swap.png",
+          "sha256": "c48b50e2b2375b784b61979a2b0880d00635ccb005ddc990ca3d6d953c9c4d6e"
+        }
+      ],
+      "beforeCount": 5
+    },
+    {
+      "id": "09-noir-phosphor-monogram",
+      "title": "Subcult OS \u00b7 Phosphor Signature",
+      "style": "Neo-noir / CRT cel anime",
+      "source": "round-2/concepts/14-subcult-os-noir.png",
+      "logo": "Scanline SC terminal glyph",
+      "details": "Preserve the adult operator's face, glasses, typing hands, rainy night window, very dark room, CRT hardware, patstack rack sticker and green screen windows. Remove the floating purple SC circle and URL from bottom-left and reconstruct the dark chair/floor texture. Redesign the central existing OS graphic ON THE CRT as a bespoke angular SC phosphor monogram built from a small grid of luminous green terminal segments. The connected SC lettering shares one vertical stroke, subtle scanline breakup and halation, with \"SUBCULT OS\" below and a very small \"subcult.tv\" at the bottom of the screen. The mark must bow with the CRT glass, share its low brightness and reflections, illuminate the scene consistently and look drawn in the same restrained cel anime. Keep the printed patstack sticker and terminal window lines. No detached corner logo or new bright graphics elsewhere.",
+      "projects": [
+        "Subcult OS",
+        "patstack",
+        "tmux popups",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/09-noir-phosphor-monogram.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the adult operator's face, glasses, typing hands, rainy night window, very dark room, CRT hardware, patstack rack sticker and green screen windows. Remove the floating purple SC circle and URL from bottom-left and reconstruct the dark chair/floor texture. Redesign the central existing OS graphic ON THE CRT as a bespoke angular SC phosphor monogram built from a small grid of luminous green terminal segments. The connected SC lettering shares one vertical stroke, subtle scanline breakup and halation, with \"SUBCULT OS\" below and a very small \"subcult.tv\" at the bottom of the screen. The mark must bow with the CRT glass, share its low brightness and reflections, illuminate the scene consistently and look drawn in the same restrained cel anime. Keep the printed patstack sticker and terminal window lines. No detached corner logo or new bright graphics elsewhere.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-63bf2090-bbdf-41e0-b608-0fe4267fd856.png",
+      "file": "concepts/09-noir-phosphor-monogram.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d",
+      "referenceSha256": "480dcc4330db41d640f524479c8938da0ff09c476dc7f88a95a41c9044c3580c",
+      "rootId": "09-noir-phosphor-monogram",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "09-noir-phosphor-monogram",
+          "title": "Subcult OS \u00b7 Phosphor Signature",
+          "file": "concepts/09-noir-phosphor-monogram.png"
+        },
+        {
+          "round": "round-4",
+          "id": "09-noir-rooftop-relay",
+          "title": "Subcult OS \u00b7 Rooftop Relay",
+          "file": "concepts/09-noir-rooftop-relay.png"
+        },
+        {
+          "round": "round-6",
+          "id": "09-noir-subcult-os-cable-vault",
+          "title": "Subcult OS \u00b7 Cable Vault",
+          "file": "concepts/09-noir-subcult-os-cable-vault.png"
+        }
+      ],
+      "needed": 2,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "09-noir-phosphor-monogram",
+          "title": "Subcult OS \u00b7 Phosphor Signature",
+          "file": "round-3/concepts/09-noir-phosphor-monogram.png",
+          "sha256": "e7c2d788e50564ec4c8d48f751e1a504cf6cbddbe23eebf2153547840c8adc0d"
+        },
+        {
+          "round": "round-4",
+          "id": "09-noir-rooftop-relay",
+          "title": "Subcult OS \u00b7 Rooftop Relay",
+          "file": "round-4/concepts/09-noir-rooftop-relay.png",
+          "sha256": "e6ea8f651b301ec8611e454cf1f9d512e8a361dcadaf72a29e72093678b08542"
+        },
+        {
+          "round": "round-6",
+          "id": "09-noir-subcult-os-cable-vault",
+          "title": "Subcult OS \u00b7 Cable Vault",
+          "file": "round-6/concepts/09-noir-subcult-os-cable-vault.png",
+          "sha256": "1afb17fbb77c6f44540ed57009330214024ba9ad323adc0eb01a9102654a141b"
+        },
+        {
+          "id": "39-noir-platform-terminal",
+          "title": "Subcult OS \u00b7 Platform Terminal",
+          "round": "round-7",
+          "file": "round-7/concepts/39-noir-platform-terminal.png",
+          "sha256": "81eea842c83dbdd219112153bd3458016ff531570359559595abb9141c87df5e"
+        },
+        {
+          "id": "40-noir-backup-room",
+          "title": "Subcult OS \u00b7 Backup Room",
+          "round": "round-7",
+          "file": "round-7/concepts/40-noir-backup-room.png",
+          "sha256": "83a092b9262fbc2deaf1ab118516a33357d27ebe932239dafd6dc6695fe36625"
+        }
+      ],
+      "beforeCount": 3
+    },
+    {
+      "id": "10-galaxy-astrolabe-crest",
+      "title": "Clustr Galaxy \u00b7 Observatory Crest",
+      "style": "Cosmic illustration / vintage astronomy anime",
+      "source": "round-2/concepts/17-clustr-galaxy-observatory.png",
+      "logo": "Engraved SC astrolabe crest",
+      "details": "Preserve Chora, her face and pose, the brass telescope, star chart with LEFT FIELD mark, CLUSTR GALAXY plaque, whole observatory terrace, galaxy and midnight/ochre print palette. Remove the saturated purple circle and URL from the lower-right, continuing the ink-textured terrace and vine shadows behind. Design a small SC observatory guild crest physically engraved in warm brass on the instrument's broad circular side plate or pedestal: S and C interwoven with two orbit arcs and a tiny star, an ingenious original astronomy monogram, fine dark etched lines worn into ochre metal, matched to the vintage printed illustration. Add tiny engraved \"subcult.tv\" along the lower rim of that plate if possible. No bright neon, no floating graphic, no separate corner logo, and do not turn the stars into huge lettering.",
+      "projects": [
+        "Clustr Galaxy",
+        "Left Field",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/10-galaxy-astrolabe-crest.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve Chora, her face and pose, the brass telescope, star chart with LEFT FIELD mark, CLUSTR GALAXY plaque, whole observatory terrace, galaxy and midnight/ochre print palette. Remove the saturated purple circle and URL from the lower-right, continuing the ink-textured terrace and vine shadows behind. Design a small SC observatory guild crest physically engraved in warm brass on the instrument's broad circular side plate or pedestal: S and C interwoven with two orbit arcs and a tiny star, an ingenious original astronomy monogram, fine dark etched lines worn into ochre metal, matched to the vintage printed illustration. Add tiny engraved \"subcult.tv\" along the lower rim of that plate if possible. No bright neon, no floating graphic, no separate corner logo, and do not turn the stars into huge lettering.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-998dad4b-ab62-47d8-97f9-67f5c0c49f66.png",
+      "file": "concepts/10-galaxy-astrolabe-crest.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda",
+      "referenceSha256": "16a4ad81a217fb9b03f55a2ddf79f79c6e2a66e73b2dd38a6d1ec690da427076",
+      "rootId": "10-galaxy-astrolabe-crest",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "10-galaxy-astrolabe-crest",
+          "title": "Clustr Galaxy \u00b7 Observatory Crest",
+          "file": "concepts/10-galaxy-astrolabe-crest.png"
+        },
+        {
+          "round": "round-4",
+          "id": "10-cosmic-common-orbit",
+          "title": "Clustr Galaxy \u00b7 The Common Orbit",
+          "file": "concepts/10-cosmic-common-orbit.png"
+        },
+        {
+          "round": "round-5",
+          "id": "07-cosmic-orrery-ferry",
+          "title": "Clustr Galaxy \u00b7 The Orrery Ferry",
+          "file": "concepts/07-cosmic-orrery-ferry.png"
+        },
+        {
+          "round": "round-5",
+          "id": "08-cosmic-radio-orchard",
+          "title": "Clustr Galaxy \u00b7 The Radio Orchard",
+          "file": "concepts/08-cosmic-radio-orchard.png"
+        },
+        {
+          "round": "round-6",
+          "id": "10-cosmic-desert-eclipse-station",
+          "title": "Clustr Galaxy \u00b7 Eclipse Station",
+          "file": "concepts/10-cosmic-desert-eclipse-station.png"
+        }
+      ],
+      "needed": 0,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "10-galaxy-astrolabe-crest",
+          "title": "Clustr Galaxy \u00b7 Observatory Crest",
+          "file": "round-3/concepts/10-galaxy-astrolabe-crest.png",
+          "sha256": "5b2d2b22ae53112a5c4adee769269294a121ae0db398249eb0e5286ceb335dda"
+        },
+        {
+          "round": "round-4",
+          "id": "10-cosmic-common-orbit",
+          "title": "Clustr Galaxy \u00b7 The Common Orbit",
+          "file": "round-4/concepts/10-cosmic-common-orbit.png",
+          "sha256": "60d6a7148870877f996c63ef5f45d5f2342865aaa647240dc793662a07218a6c"
+        },
+        {
+          "round": "round-5",
+          "id": "07-cosmic-orrery-ferry",
+          "title": "Clustr Galaxy \u00b7 The Orrery Ferry",
+          "file": "round-5/concepts/07-cosmic-orrery-ferry.png",
+          "sha256": "9c4d3e1a6e29a40584e53053148c51bddc6a69533b8c50ad4193d26a7f0aa516"
+        },
+        {
+          "round": "round-5",
+          "id": "08-cosmic-radio-orchard",
+          "title": "Clustr Galaxy \u00b7 The Radio Orchard",
+          "file": "round-5/concepts/08-cosmic-radio-orchard.png",
+          "sha256": "63cd20d7f3e93a220cf7b6cbf265d04340b9d2e7e8c6f042fa7fd9ada7ccb104"
+        },
+        {
+          "round": "round-6",
+          "id": "10-cosmic-desert-eclipse-station",
+          "title": "Clustr Galaxy \u00b7 Eclipse Station",
+          "file": "round-6/concepts/10-cosmic-desert-eclipse-station.png",
+          "sha256": "1a24c25813864a751cf9cad5b61403df6a88d87605b85de4b8b6e12b99b97713"
+        }
+      ],
+      "beforeCount": 5
+    },
+    {
+      "id": "11-prichal-flight-patch",
+      "title": "Prichal / Pirs \u00b7 Flight Crew",
+      "style": "1980s mecha OVA",
+      "source": "round-2/concepts/09-prichal-pirs-ova.png",
+      "logo": "Woven SC flight-crew wing",
+      "details": "Preserve the engineer's exact face, brown hair, dark glasses, blue work suit, hands and tool, Prichal wall identity AND circular sleeve patch, Pirs mark on the red toolbox, Earth view and mechanical linework. Remove the floating purple SC badge and URL from lower-right, restoring the workbench cabinet beneath it. Put a new small SC flight-crew wing above the engineer's breast pocket: interlocking cream angular S and C framed by two SHORT horizontal fabric wing bars and one muted vermilion stitch accent, original compact retro space-program insignia. Match the inked OVA contours, fabric weave, folds, wear and station lighting. Do not replace or compete with the Prichal sleeve patch. Put tiny \"subcult.tv\" as faded cream silkscreen on the workbench cabinet where the floating logo was, physically aligned to the metal panel, no standalone lockup.",
+      "projects": [
+        "Prichal",
+        "Pirs",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/11-prichal-flight-patch.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the engineer's exact face, brown hair, dark glasses, blue work suit, hands and tool, Prichal wall identity AND circular sleeve patch, Pirs mark on the red toolbox, Earth view and mechanical linework. Remove the floating purple SC badge and URL from lower-right, restoring the workbench cabinet beneath it. Put a new small SC flight-crew wing above the engineer's breast pocket: interlocking cream angular S and C framed by two SHORT horizontal fabric wing bars and one muted vermilion stitch accent, original compact retro space-program insignia. Match the inked OVA contours, fabric weave, folds, wear and station lighting. Do not replace or compete with the Prichal sleeve patch. Put tiny \"subcult.tv\" as faded cream silkscreen on the workbench cabinet where the floating logo was, physically aligned to the metal panel, no standalone lockup.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-971ae7ac-1049-41a0-be26-6da45b922aec.png",
+      "file": "concepts/11-prichal-flight-patch.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42",
+      "referenceSha256": "179b9da1af9db2a2d61b64fe08c76a3f7a42b5b785b9cb84bc0960958e131514",
+      "rootId": "11-prichal-flight-patch",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "11-prichal-flight-patch",
+          "title": "Prichal / Pirs \u00b7 Flight Crew",
+          "file": "concepts/11-prichal-flight-patch.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "11-prichal-flight-patch",
+          "title": "Prichal / Pirs \u00b7 Flight Crew",
+          "file": "round-3/concepts/11-prichal-flight-patch.png",
+          "sha256": "e0a1a69d74a46ee7a4487f9631b497c71c5a52870f6469fb52a4f98a8d3eaf42"
+        },
+        {
+          "id": "01-ova-airlock-orchard",
+          "title": "Prichal \u00b7 Airlock Orchard",
+          "round": "round-7",
+          "file": "round-7/concepts/01-ova-airlock-orchard.png",
+          "sha256": "3ace7148ff006d20d5e187385db183fb170241929473b86f03fe77a3bc02d5db"
+        },
+        {
+          "id": "02-ova-dockside-dawn",
+          "title": "Pirs \u00b7 Dockside Dawn",
+          "round": "round-7",
+          "file": "round-7/concepts/02-ova-dockside-dawn.png",
+          "sha256": "b1d55c26b6f41ca40ef2a91fba096bc3080fded81a37dfa17c55ded49d7f0eda"
+        },
+        {
+          "id": "03-ova-tool-crib",
+          "title": "Prichal \u00b7 The Tool Crib",
+          "round": "round-7",
+          "file": "round-7/concepts/03-ova-tool-crib.png",
+          "sha256": "8fcc8d10832e033874cbeb7367407c9546db2eb4688096e4092558e4578b8f3b"
+        },
+        {
+          "id": "04-ova-window-shift",
+          "title": "Pirs \u00b7 Window Shift",
+          "round": "round-7",
+          "file": "round-7/concepts/04-ova-window-shift.png",
+          "sha256": "8ff8ae91b1a643882352f813e6d3513cb83407be7c3cbf71f156915a29b1583d"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "12-undertow-neon-signature",
+      "title": "Undertow \u00b7 Sunset Neon",
+      "style": "City-pop sunset anime",
+      "source": "round-2/concepts/10-undertow-city-pop.png",
+      "logo": "Connected SC neon-tube script",
+      "details": "Preserve the producer's face, glasses, headphones, lavender jacket, harbor sunset, synth, Undertow spectrum mark and existing UNDERTOW neon window sign, BACKLINE road case and pastel paint texture. Remove the floating purple logo/URL at bottom-right and reconstruct the existing road case and floor texture there. Put a small connected SC signature made from real curved neon tubing on the glass immediately BELOW and to one side of the UNDERTOW sign, safely inside the window frame: fluid early-1980s record-label script S joined to C with a single elegant continuous flourish, warm peach with restrained pink-blue reflected light. It must be thinner, softer, dimmer and smaller than the UNDERTOW sign, part of this same drawn scene, with tube joints, soft halos and a faint glass reflection. Tiny \"subcult.tv\" can be etched in pale cream on the lower window rail. No chrome floating badge or disconnected corner branding.",
+      "projects": [
+        "Undertow",
+        "Backline",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/12-undertow-neon-signature.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the producer's face, glasses, headphones, lavender jacket, harbor sunset, synth, Undertow spectrum mark and existing UNDERTOW neon window sign, BACKLINE road case and pastel paint texture. Remove the floating purple logo/URL at bottom-right and reconstruct the existing road case and floor texture there. Put a small connected SC signature made from real curved neon tubing on the glass immediately BELOW and to one side of the UNDERTOW sign, safely inside the window frame: fluid early-1980s record-label script S joined to C with a single elegant continuous flourish, warm peach with restrained pink-blue reflected light. It must be thinner, softer, dimmer and smaller than the UNDERTOW sign, part of this same drawn scene, with tube joints, soft halos and a faint glass reflection. Tiny \"subcult.tv\" can be etched in pale cream on the lower window rail. No chrome floating badge or disconnected corner branding.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-60e68aa1-c5eb-422d-b3c7-2e33b06151c5.png",
+      "file": "concepts/12-undertow-neon-signature.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1",
+      "referenceSha256": "cccdcaf6735ca827dcd0fd90cfd60b39eafa56b75126279a1c48f7d541f4d750",
+      "rootId": "12-undertow-neon-signature",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "12-undertow-neon-signature",
+          "title": "Undertow \u00b7 Sunset Neon",
+          "file": "concepts/12-undertow-neon-signature.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "12-undertow-neon-signature",
+          "title": "Undertow \u00b7 Sunset Neon",
+          "file": "round-3/concepts/12-undertow-neon-signature.png",
+          "sha256": "e6c3809a61f3556914842508ebe732e2a5ad3405ddae3c5553e82dc06d2cafe1"
+        },
+        {
+          "id": "05-citypop-record-shop",
+          "title": "Undertow \u00b7 Closing Time",
+          "round": "round-7",
+          "file": "round-7/concepts/05-citypop-record-shop.png",
+          "sha256": "d68aec3743b20b9e3256999aa1fdf1ddae5147399060a6cc4eab799b96c2ff70"
+        },
+        {
+          "id": "06-citypop-beach-broadcast",
+          "title": "Undertow \u00b7 Beach Broadcast",
+          "round": "round-7",
+          "file": "round-7/concepts/06-citypop-beach-broadcast.png",
+          "sha256": "0c5a02a0691f0ad1b81bd6c27feccb3944ba11ee9d9e8380e819706ad46286ac"
+        },
+        {
+          "id": "07-citypop-rainy-overpass",
+          "title": "Undertow \u00b7 Rainy Overpass",
+          "round": "round-7",
+          "file": "round-7/concepts/07-citypop-rainy-overpass.png",
+          "sha256": "3a883deaa10bad90d0f13bbf4058e298f245c3f02d380e604f7bff45b7cc72db"
+        },
+        {
+          "id": "08-citypop-first-light-balcony",
+          "title": "Undertow \u00b7 First-Light Balcony",
+          "round": "round-7",
+          "file": "round-7/concepts/08-citypop-first-light-balcony.png",
+          "sha256": "0dd2d1e6a022f21f9cd4156dc63764b71d4c82e3f38beebff4ee04268ffda850"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "13-clpr-rooftop-tag",
+      "title": "clpr / Chatty Cat \u00b7 Rooftop Crew",
+      "style": "Y2K action anime / graphic graffiti",
+      "source": "round-2/concepts/12-clpr-y2k-courier.png",
+      "logo": "Foreshortened SC speed tag",
+      "details": "Keep the courier's exact face, glasses, brown hair, crouching pose and hands, the clpr bag/play logo, HEADCOUNT clicker, pixelcat on the receiver, skyline and orange motion slashes. Remove the huge floating purple SC circle, its tiny triangle and URL at the upper-right. Continue the same purple sky and paper grain behind, keeping the useful quieter sky. Put a smaller original SC speed tag painted on the VERTICAL FRONT FACE of the foreground concrete roof ledge toward the lower-left, fully inset and not touching the courier's hand. Invent sharp forward-leaning connected S and C, cream paint with a single orange speed cut, underground skate-crew and Y2K courier identity grammar, two distinct readable letters, no copied commercial logo. The tag must be drawn in the ledge's perspective, interrupted by scuffs and concrete grain, outlined with the same thick brushwork as the picture. Tiny spray-stencil \"subcult.tv\" below only if it fits. No detached branding in the sky, no new characters or objects.",
+      "projects": [
+        "clpr",
+        "Chatty Cat",
+        "Headcount",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/13-clpr-rooftop-tag.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the courier's exact face, glasses, brown hair, crouching pose and hands, the clpr bag/play logo, HEADCOUNT clicker, pixelcat on the receiver, skyline and orange motion slashes. Remove the huge floating purple SC circle, its tiny triangle and URL at the upper-right. Continue the same purple sky and paper grain behind, keeping the useful quieter sky. Put a smaller original SC speed tag painted on the VERTICAL FRONT FACE of the foreground concrete roof ledge toward the lower-left, fully inset and not touching the courier's hand. Invent sharp forward-leaning connected S and C, cream paint with a single orange speed cut, underground skate-crew and Y2K courier identity grammar, two distinct readable letters, no copied commercial logo. The tag must be drawn in the ledge's perspective, interrupted by scuffs and concrete grain, outlined with the same thick brushwork as the picture. Tiny spray-stencil \"subcult.tv\" below only if it fits. No detached branding in the sky, no new characters or objects.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-893c6f4a-eede-4905-968a-b57c4433f882.png",
+      "file": "concepts/13-clpr-rooftop-tag.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853",
+      "referenceSha256": "f6769cfc2cf632293888ac92ccc335a310db16bada70fb9f14b6f83e23208378",
+      "rootId": "13-clpr-rooftop-tag",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "13-clpr-rooftop-tag",
+          "title": "clpr / Chatty Cat \u00b7 Rooftop Crew",
+          "file": "concepts/13-clpr-rooftop-tag.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "13-clpr-rooftop-tag",
+          "title": "clpr / Chatty Cat \u00b7 Rooftop Crew",
+          "file": "round-3/concepts/13-clpr-rooftop-tag.png",
+          "sha256": "f993b40b0b6ad4b687756fe3f92f082fef79574e2fd5859db6332a93bd8dc853"
+        },
+        {
+          "id": "09-y2k-stairwell-dash",
+          "title": "clpr \u00b7 Stairwell Dash",
+          "round": "round-7",
+          "file": "round-7/concepts/09-y2k-stairwell-dash.png",
+          "sha256": "cbed3de8179eaa54d19bb81f1b38ea554364beeb15dfcad7315ad85800b9db72"
+        },
+        {
+          "id": "10-y2k-antenna-repair",
+          "title": "Chatty Cat \u00b7 Antenna Break",
+          "round": "round-7",
+          "file": "round-7/concepts/10-y2k-antenna-repair.png",
+          "sha256": "79a2f0fda0492be63f448f1f5e12539f0b59446cf11dd757674dbd260dee1ca0"
+        },
+        {
+          "id": "11-y2k-last-connection",
+          "title": "Headcount \u00b7 Last Connection",
+          "round": "round-7",
+          "file": "round-7/concepts/11-y2k-last-connection.png",
+          "sha256": "2ee88599747aba12d151e90612802e0a2631d51dab64c761f03b14ed78495eb2"
+        },
+        {
+          "id": "12-y2k-night-market-relay",
+          "title": "clpr \u00b7 Night Market Relay",
+          "round": "round-7",
+          "file": "round-7/concepts/12-y2k-night-market-relay.png",
+          "sha256": "2f247246f90e22c7bf05c94d03b1ed153e2f50e2772f2160d8d392270968fab0"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "14-rekolekt-ink-colophon",
+      "title": "Rekolekt / Subsets \u00b7 Ink Colophon",
+      "style": "Loose ink / pale watercolor",
+      "source": "round-2/concepts/13-rekolekt-paper-morning.png",
+      "logo": "Hand-drawn SC ink ligature",
+      "details": "Keep the adult reader's exact identity, face, glasses, pose and hands, the rekolekt laptop mark/text, Subsets stationery tiles, TADOOER planner, desk objects, window plant and airy cream paper negative space. Remove the large purple SC circle and heavy sans URL from bottom-left, restoring the delicate watercolor floor/wash. Replace in the same general quiet area with a MUCH smaller light-touch artist's colophon: a clever continuous fine-pen S joined to C, custom restrained monogram, sepia-gray ink with a single muted sage brushstroke in its counterform, visibly hand-drawn with the same broken ink line and watercolor bleed as the illustration. About 6% of image width. Tiny lowercase \"subcult.tv\" in uneven handwritten serif below, no thick digital type or surrounding seal. Preserve the calm light feeling and generous empty upper-left area.",
+      "projects": [
+        "Rekolekt",
+        "Subsets",
+        "Tadooer",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/14-rekolekt-ink-colophon.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the adult reader's exact identity, face, glasses, pose and hands, the rekolekt laptop mark/text, Subsets stationery tiles, TADOOER planner, desk objects, window plant and airy cream paper negative space. Remove the large purple SC circle and heavy sans URL from bottom-left, restoring the delicate watercolor floor/wash. Replace in the same general quiet area with a MUCH smaller light-touch artist's colophon: a clever continuous fine-pen S joined to C, custom restrained monogram, sepia-gray ink with a single muted sage brushstroke in its counterform, visibly hand-drawn with the same broken ink line and watercolor bleed as the illustration. About 6% of image width. Tiny lowercase \"subcult.tv\" in uneven handwritten serif below, no thick digital type or surrounding seal. Preserve the calm light feeling and generous empty upper-left area.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-89048da5-18c8-4aa4-85f3-8888830924ec.png",
+      "file": "concepts/14-rekolekt-ink-colophon.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748",
+      "referenceSha256": "3751a923d4b57cc8ce2cfc65c5dfa70c84f01ec649f254c5cccb25f6391d1a5c",
+      "rootId": "14-rekolekt-ink-colophon",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "14-rekolekt-ink-colophon",
+          "title": "Rekolekt / Subsets \u00b7 Ink Colophon",
+          "file": "concepts/14-rekolekt-ink-colophon.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "14-rekolekt-ink-colophon",
+          "title": "Rekolekt / Subsets \u00b7 Ink Colophon",
+          "file": "round-3/concepts/14-rekolekt-ink-colophon.png",
+          "sha256": "c63157ee65c61082ef364c30e397febbb4fb28b16d3fb84f3f409514b4541748"
+        },
+        {
+          "id": "13-ink-listening-carriage",
+          "title": "Rekolekt \u00b7 Listening Carriage",
+          "round": "round-7",
+          "file": "round-7/concepts/13-ink-listening-carriage.png",
+          "sha256": "d78e40320f33c3830b90db975d39f70941907c002565c1e200bc661832741d91"
+        },
+        {
+          "id": "14-ink-pocket-garden",
+          "title": "Subsets \u00b7 Pocket Garden",
+          "round": "round-7",
+          "file": "round-7/concepts/14-ink-pocket-garden.png",
+          "sha256": "c25973a82da75493202dbe53f81255a9a942b0a195cf152037d339b63ddea476"
+        },
+        {
+          "id": "15-ink-kitchen-plan",
+          "title": "Tadooer \u00b7 Kitchen Plan",
+          "round": "round-7",
+          "file": "round-7/concepts/15-ink-kitchen-plan.png",
+          "sha256": "f87752ad76cd5cacdd8687fb808eb2b20446ae60f882146bf872e5a03b746697"
+        },
+        {
+          "id": "16-ink-courtyard-interview",
+          "title": "Rekolekt \u00b7 Courtyard Interview",
+          "round": "round-7",
+          "file": "round-7/concepts/16-ink-courtyard-interview.png",
+          "sha256": "7dd082685238dd80a9dda2415d236121e9d134c61e01da3bec3801577ea77238"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "15-riot-xerox-masthead",
+      "title": "Riot Grrrl \u00b7 Cut-and-Paste Press",
+      "style": "Punk manga / xerox / risograph",
+      "source": "round-2/concepts/15-riot-grrrl-zine-room.png",
+      "logo": "Torn-paper SUBCULT masthead",
+      "details": "Preserve the adult punk woman's exact face, asymmetric black-and-teal haircut, clothes, jewelry and hands, her RIOT GRRRL zine with the Arkhiv page mark, background xerox room, pink/teal/cream palette and all coarse ink textures. Remove the smooth purple circular badge at top-right. Replace it within the same torn paper collage language with a small horizontally ragged SUBCULT masthead: the exact seven letters S U B C U L T, cut from three different bold condensed vintage headline faces and pasted into one deliberate compact unit, uneven baselines, black xerox letter blocks, paper fibers and a thin hot-pink misregistered layer behind. Keep lots of open paper between the woman and the upper-right masthead; do not make it huge. The existing lower-right \"subcult.tv\" can remain but must become rubbed cream type on the existing torn black scrap, with a dry teal ink underline, matching coarse xerox tooth rather than polished vector text. No clean circular logo or invented workspace labels.",
+      "projects": [
+        "Riot Grrrl Zine Archive",
+        "Arkhiv",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/15-riot-xerox-masthead.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nPreserve the adult punk woman's exact face, asymmetric black-and-teal haircut, clothes, jewelry and hands, her RIOT GRRRL zine with the Arkhiv page mark, background xerox room, pink/teal/cream palette and all coarse ink textures. Remove the smooth purple circular badge at top-right. Replace it within the same torn paper collage language with a small horizontally ragged SUBCULT masthead: the exact seven letters S U B C U L T, cut from three different bold condensed vintage headline faces and pasted into one deliberate compact unit, uneven baselines, black xerox letter blocks, paper fibers and a thin hot-pink misregistered layer behind. Keep lots of open paper between the woman and the upper-right masthead; do not make it huge. The existing lower-right \"subcult.tv\" can remain but must become rubbed cream type on the existing torn black scrap, with a dry teal ink underline, matching coarse xerox tooth rather than polished vector text. No clean circular logo or invented workspace labels.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-6d8842e9-76b4-496c-9766-5f34b4c14248.png",
+      "file": "concepts/15-riot-xerox-masthead.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c",
+      "referenceSha256": "07431f426d1129a8ac045ce1c876b4e2b4572380c3de5ab54fb2713b981b051c",
+      "rootId": "15-riot-xerox-masthead",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "15-riot-xerox-masthead",
+          "title": "Riot Grrrl \u00b7 Cut-and-Paste Press",
+          "file": "concepts/15-riot-xerox-masthead.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "15-riot-xerox-masthead",
+          "title": "Riot Grrrl \u00b7 Cut-and-Paste Press",
+          "file": "round-3/concepts/15-riot-xerox-masthead.png",
+          "sha256": "3bd06c1e2abc77fcf85aef71b1629635cbee664bf2f316082da0969e7f1d213c"
+        },
+        {
+          "id": "17-punk-copy-machine-night",
+          "title": "Riot Grrrl \u00b7 Copy Machine Night",
+          "round": "round-7",
+          "file": "round-7/concepts/17-punk-copy-machine-night.png",
+          "sha256": "013a24221fcb4db68cbf837f260c2feed56530a0da9fb90facc1d61b3c059f32"
+        },
+        {
+          "id": "18-punk-bookmobile-gig",
+          "title": "Riot Grrrl \u00b7 Bookmobile Gig",
+          "round": "round-7",
+          "file": "round-7/concepts/18-punk-bookmobile-gig.png",
+          "sha256": "243f9c9b1016568719f332f55dbd760dbf1f0576554589f3884a6b93f28782f1"
+        },
+        {
+          "id": "19-punk-sticker-swap",
+          "title": "Riot Grrrl \u00b7 Sticker Swap",
+          "round": "round-7",
+          "file": "round-7/concepts/19-punk-sticker-swap.png",
+          "sha256": "614f5e0444501b3851e69e20313c60cc25ce3b4f40b053819cf71670397c49e2"
+        },
+        {
+          "id": "20-punk-staple-crew",
+          "title": "Arkhiv \u00b7 Staple Crew",
+          "round": "round-7",
+          "file": "round-7/concepts/20-punk-staple-crew.png",
+          "sha256": "5315070d59477aeb509a075e883b5bb33e452006e961c98f95ffb92097a4e244"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "16-spool-clay-broadcast",
+      "title": "Spool \u00b7 Handmade Broadcast Ident",
+      "style": "Stop-motion / CRT / broadcast",
+      "source": "round-2/concepts/16-spool-broadcast-club.png",
+      "logo": "Tactile SC clay TV ident",
+      "details": "Keep the handmade Spool puppet, all CRTs, leafy miniature clubhouse, rainy window, lamp, furniture, fuzzy rug, and the shelf labels HASANARA, Bill Nye TV, Democracy Now!, LINEAGE and dedhed exactly recognizable. Remove the small floating purple circle/URL lockup at bottom-right and rebuild the woven rug and chair texture beneath. The main big CRT screen already carries an SC broadcast mark: refine this INTO the style-specific logo. Make SC look like a photographed, hand-cut foam-and-painted-clay channel ident with playful chunky interlocking cream S and C, imperfect plum sides, tiny tool marks, a short acid-green tape tab, and a restrained lilac diagonal backdrop. Show it as an image actually transmitted through this curved CRT, including scanlines, phosphor color bleeding, slight screen bow and reflections. It should have handmade independent-animation / 1990s music-TV personality. Put tiny \"subcult.tv\" in warm cream on the lower area WITHIN the big TV screen. Keep the main screen's existing visual size and character; no external corner signature, no new badge on the puppet. The mug's small painted SC can stay tactile and unobtrusive.",
+      "projects": [
+        "SUBCULT",
+        "HasanAra",
+        "Bill Nye TV",
+        "Democracy Now! broadcast archive",
+        "Lineage",
+        "Dedhed"
+      ],
+      "reference": "round-3/concepts/16-spool-clay-broadcast.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the handmade Spool puppet, all CRTs, leafy miniature clubhouse, rainy window, lamp, furniture, fuzzy rug, and the shelf labels HASANARA, Bill Nye TV, Democracy Now!, LINEAGE and dedhed exactly recognizable. Remove the small floating purple circle/URL lockup at bottom-right and rebuild the woven rug and chair texture beneath. The main big CRT screen already carries an SC broadcast mark: refine this INTO the style-specific logo. Make SC look like a photographed, hand-cut foam-and-painted-clay channel ident with playful chunky interlocking cream S and C, imperfect plum sides, tiny tool marks, a short acid-green tape tab, and a restrained lilac diagonal backdrop. Show it as an image actually transmitted through this curved CRT, including scanlines, phosphor color bleeding, slight screen bow and reflections. It should have handmade independent-animation / 1990s music-TV personality. Put tiny \"subcult.tv\" in warm cream on the lower area WITHIN the big TV screen. Keep the main screen's existing visual size and character; no external corner signature, no new badge on the puppet. The mug's small painted SC can stay tactile and unobtrusive.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-81415a96-3d0e-483e-8466-c2ffb9aacbba.png",
+      "file": "concepts/16-spool-clay-broadcast.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893",
+      "referenceSha256": "0f73e6fea0d3714689dbc5aa31595ee88e495d2047bb8711073919e68adb6241",
+      "rootId": "16-spool-clay-broadcast",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "16-spool-clay-broadcast",
+          "title": "Spool \u00b7 Handmade Broadcast Ident",
+          "file": "concepts/16-spool-clay-broadcast.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "16-spool-clay-broadcast",
+          "title": "Spool \u00b7 Handmade Broadcast Ident",
+          "file": "round-3/concepts/16-spool-clay-broadcast.png",
+          "sha256": "930229b7639a8d86c66ce817730c65acf9a9312520dfd4c2a17d1bc8375bd893"
+        },
+        {
+          "id": "21-broadcast-rooftop-transmitter",
+          "title": "Spool \u00b7 Rooftop Transmitter",
+          "round": "round-7",
+          "file": "round-7/concepts/21-broadcast-rooftop-transmitter.png",
+          "sha256": "c57a218569409575b7b86f3048e6e69cfd6903a5333095c2a2d903235eb54010"
+        },
+        {
+          "id": "22-broadcast-library-cart",
+          "title": "Spool \u00b7 The Library Cart",
+          "round": "round-7",
+          "file": "round-7/concepts/22-broadcast-library-cart.png",
+          "sha256": "72fefa610db0a6095206f3f9fce05a83adb1d5b0d072c8643acb3242b2827566"
+        },
+        {
+          "id": "23-broadcast-couch-coop",
+          "title": "Spool \u00b7 Couch Cooperative",
+          "round": "round-7",
+          "file": "round-7/concepts/23-broadcast-couch-coop.png",
+          "sha256": "9473c59ef2ea5e0dc388b7c0e78df5c128efa328dac0b4159498b51f3778da88"
+        },
+        {
+          "id": "24-broadcast-repair-channel",
+          "title": "Spool \u00b7 Repair Channel",
+          "round": "round-7",
+          "file": "round-7/concepts/24-broadcast-repair-channel.png",
+          "sha256": "6480de2a765a838ae697ecdb4d0b3a90e1e1a43329d70250fac10edb9e85cfb6"
+        }
+      ],
+      "beforeCount": 1
+    },
+    {
+      "id": "17-metronome-amp-badge",
+      "title": "Metronome + Tuner \u00b7 Soundcheck Badge",
+      "style": "Graphic gouache / music anime",
+      "source": "round-2/concepts/18-metronome-creator-soundcheck.png",
+      "logo": "Painted SC equipment-maker badge",
+      "details": "Keep the exact guitar and playing hands, Spool listening on the amp, the warm gouache sunset, chunky brush texture, BACKLINE amp label, METRONOME + TUNER text, ytclip/twitchdl/super-productivity-mcp stickers, open practice book, cable and room. Remove the purple corner SC circle/URL from lower-right and continue the dark painted floor. Integrate a compact original SC maker's badge on the amp grille, near its lower-left and below the control row without covering the BACKLINE label: interlocking S and C drawn like a handmade vintage guitar-equipment wordmark, cream enamel with one burnt-orange slash, shaped in a slim lozenge or open horizontal footprint rather than a circle. The badge follows the grille's angle, casts a tiny shadow, and is painted in the SAME dry gouache strokes, not shiny product-photo chrome or vector pasted on. Tiny \"subcult.tv\" can appear underneath as small rubbed paint on the amp wood rim. No corner logo, no new instruments or extra props.",
+      "projects": [
+        "Metronome + Tuner",
+        "super-productivity-mcp",
+        "ytclip",
+        "twitchdl",
+        "Backline",
+        "SUBCULT"
+      ],
+      "reference": "round-3/concepts/17-metronome-amp-badge.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one full-bleed 16:10 desktop wallpaper revision. Image 1 is the EDIT TARGET, an artwork the owner has approved. Preserve its scene, character identities, facial expressions, proportions, framing, palette, lighting, materials, texture and negative space as closely as possible. Change only the branding treatment and its immediate surroundings. Generate an original SUBCULT / SC logo in the exact drawing and material language of this individual artwork, with lettering shaped as a distinctive coherent emblem rather than generic typed initials. The owner's complaint is that the same crisp purple circular SC badge looked pasted on. Remove any floating purple-circle SC badge, green underline and detached corporate URL lockup, repairing the scene beneath. Do not reuse that badge or add an overlay watermark. Brand colors may adapt to the artwork; continuity comes from the readable letters SC or SUBCULT. Keep existing project names and project emblems. No numbered category or workspace titles, no \"03 / ARCHIVE\" or \"05 / PRESS\", no giant new text, no poster border, no before-and-after or logo sheet. Deliver only the finished wallpaper.\nKeep the exact guitar and playing hands, Spool listening on the amp, the warm gouache sunset, chunky brush texture, BACKLINE amp label, METRONOME + TUNER text, ytclip/twitchdl/super-productivity-mcp stickers, open practice book, cable and room. Remove the purple corner SC circle/URL from lower-right and continue the dark painted floor. Integrate a compact original SC maker's badge on the amp grille, near its lower-left and below the control row without covering the BACKLINE label: interlocking S and C drawn like a handmade vintage guitar-equipment wordmark, cream enamel with one burnt-orange slash, shaped in a slim lozenge or open horizontal footprint rather than a circle. The badge follows the grille's angle, casts a tiny shadow, and is painted in the SAME dry gouache strokes, not shiny product-photo chrome or vector pasted on. Tiny \"subcult.tv\" can appear underneath as small rubbed paint on the amp wood rim. No corner logo, no new instruments or extra props.",
+      "generatedSource": "~/.codex/generated_images/01a1ac8c-e370-79a2-a93b-3d9c7abd5963/exec-949f1963-cf75-433d-88bf-48226ab6effc.png",
+      "file": "concepts/17-metronome-amp-badge.png",
+      "width": 1585,
+      "height": 992,
+      "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b",
+      "referenceSha256": "a5be4174e597c17a0f0c0c661eba0a4e3d96c185e98b4e2f6273abdfe183900a",
+      "rootId": "17-metronome-amp-badge",
+      "count": 5,
+      "existing": [
+        {
+          "round": "round-3",
+          "id": "17-metronome-amp-badge",
+          "title": "Metronome + Tuner \u00b7 Soundcheck Badge",
+          "file": "concepts/17-metronome-amp-badge.png"
+        }
+      ],
+      "needed": 4,
+      "designs": [
+        {
+          "round": "round-3",
+          "id": "17-metronome-amp-badge",
+          "title": "Metronome + Tuner \u00b7 Soundcheck Badge",
+          "file": "round-3/concepts/17-metronome-amp-badge.png",
+          "sha256": "88ec099318b121d08a9b079ce5514bcf993414bbd8901eca51af1d8f3d51527b"
+        },
+        {
+          "id": "25-gouache-cable-day",
+          "title": "Backline \u00b7 Cable Day",
+          "round": "round-7",
+          "file": "round-7/concepts/25-gouache-cable-day.png",
+          "sha256": "5faf605eecafe00049b08830866eab4e2c07b659dbab51e6186004ef484509d5"
+        },
+        {
+          "id": "26-gouache-window-practice",
+          "title": "Metronome + Tuner \u00b7 Window Practice",
+          "round": "round-7",
+          "file": "round-7/concepts/26-gouache-window-practice.png",
+          "sha256": "6fad32cff7d45369067ac0de2600a26e8c29cb55137722a60ea6f5fde62d2781"
+        },
+        {
+          "id": "27-gouache-broadcast-rehearsal",
+          "title": "ytclip / twitchdl \u00b7 Broadcast Rehearsal",
+          "round": "round-7",
+          "file": "round-7/concepts/27-gouache-broadcast-rehearsal.png",
+          "sha256": "cc8208779e04a78bff3e4e2e31ea9a3d04b5ee06227d4ab9afe4c2c5642eb55c"
+        },
+        {
+          "id": "28-gouache-last-loadout",
+          "title": "Backline \u00b7 Last Load-Out",
+          "round": "round-7",
+          "file": "round-7/concepts/28-gouache-last-loadout-v2.png",
+          "sha256": "c80ef147e2af77a068ce21ca0f757679093205d8e5b2cf0caca397de0116391d"
+        }
+      ],
+      "beforeCount": 1
+    }
+  ]
+}

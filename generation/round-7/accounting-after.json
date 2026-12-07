@@ -1,0 +1,126 @@
+{
+  "targetPerStyle": 5,
+  "totalStyles": 17,
+  "totalDistinctDesigns": 85,
+  "styles": [
+    {
+      "id": "01-acid-club-mark",
+      "style": "Minimal acid / club print",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "02-ghost-tape-imprint",
+      "style": "VHS / translucent tape abstraction",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "03-spool-riso-seal",
+      "style": "Risograph / record-label print",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "04-midnight-bench-stencil",
+      "style": "Painted archive / cel Spool",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "05-lunar-stitched-mark",
+      "style": "Stop-motion / handmade miniature",
+      "before": 5,
+      "added": 0,
+      "after": 5
+    },
+    {
+      "id": "06-moth-botanical-sigil",
+      "style": "Engraved botanical / scratchboard",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "07-arkhiv-cel-insignia",
+      "style": "1990s cel anime",
+      "before": 5,
+      "added": 0,
+      "after": 5
+    },
+    {
+      "id": "08-common-room-sewn-signature",
+      "style": "Watercolor slice of life",
+      "before": 5,
+      "added": 0,
+      "after": 5
+    },
+    {
+      "id": "09-noir-phosphor-monogram",
+      "style": "Neo-noir / CRT cel anime",
+      "before": 3,
+      "added": 2,
+      "after": 5
+    },
+    {
+      "id": "10-galaxy-astrolabe-crest",
+      "style": "Cosmic illustration / vintage astronomy anime",
+      "before": 5,
+      "added": 0,
+      "after": 5
+    },
+    {
+      "id": "11-prichal-flight-patch",
+      "style": "1980s mecha OVA",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "12-undertow-neon-signature",
+      "style": "City-pop sunset anime",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "13-clpr-rooftop-tag",
+      "style": "Y2K action anime / graphic graffiti",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "14-rekolekt-ink-colophon",
+      "style": "Loose ink / pale watercolor",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "15-riot-xerox-masthead",
+      "style": "Punk manga / xerox / risograph",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "16-spool-clay-broadcast",
+      "style": "Stop-motion / CRT / broadcast",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    },
+    {
+      "id": "17-metronome-amp-badge",
+      "style": "Graphic gouache / music anime",
+      "before": 1,
+      "added": 4,
+      "after": 5
+    }
+  ]
+}

@@ -18,7 +18,14 @@ Twenty-five SUBCULT desktop wallpapers at 3840×2400 (16:10), numbered in rotati
    - The edit was blended back over the arm area only; every other pixel is the original upscale.
    - The edit prompt is under `edits` in `prompts/prompts.json`, and the blend script is [edits/17-ova-window-shift/blend.py](edits/17-ova-window-shift/blend.py). The unedited upscale is in the history before #1.
 
-The 22 reference images are in [prompts/references](prompts/references), named after their round and concept; each matches the SHA-256 in `prompts/prompts.json`. They are concept-resolution images from earlier rounds of the same project. The earlier rounds, the Canva character sheets behind round 2, and the originals that were not upscaled stay in the generation project.
+## What else is here
+
+- [generation/](generation) is the whole generation project, copied unchanged except that absolute home paths in its JSON files were made relative (or `~/`). It holds rounds 1 to 7: every brief, manifest and per-image result record, the review notes and galleries, and all 109 generated 1586×992 images, including the 84 that were not upscaled. Start with [generation/STYLE-INDEX.md](generation/STYLE-INDEX.md).
+  - The reference image and original for each 4K wallpaper are linked from `prompts/prompts.json` (`reference.file`, `original.file`); all 50 match their recorded SHA-256.
+  - [generation/round-2/references](generation/round-2/references) has the Canva character sheets and portraits used in round 2. They are the previews Canva's connector returned, not full-resolution exports.
+- [studio-brand/](studio-brand) has the seven 2560×1440 Studio brand wallpapers that shared the `subcult-minimal` theme with the generated images. Round 1 used `5-subcult-acid.png` as an edit target.
+- [inputs/spool.png](inputs/spool.png) is the Spool sprite sheet from the `onnwee.spool` Omarchy plugin, the identity reference for Spool in rounds 1 and 2.
+- The SUBCULT and project logos that some briefs used as references are not copied here; they live in the subcult-tv repository under `studio/brands/<project>/logos/`.
 
 ## License
 
